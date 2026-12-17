@@ -1,5 +1,46 @@
 % PBN 2.1
 % EXPORT
+%Content-type: text/x-pbn; charset=UTF-8
+%Creator: BridgeComposer Version 5.118.2
+%Created: Thu Dec 17 21:59:10 2026 +0100
+%BCOptions Center STBorder STShade
+%BidAndCardSpacing Thin
+%BoardsPerPage 1
+%CardTableColors #008000,#ffffff,#aaaaaa
+%DDAFormat 0
+%DefaultPagination 0
+%Font:CardTable "Arial",11,400,0
+%Font:Commentary "Times New Roman",12,400,0
+%Font:Diagram "Times New Roman",12,400,0
+%Font:Event "Times New Roman",12,400,0
+%Font:FixedPitch "Courier New",10,400,0
+%Font:HandRecord "Arial",11,400,0
+%GutterSize 500,500
+%HRTitleDate 2026.12.13
+%HRTitleEvent "RUNDA 10, SEGMENT 1, STÓŁ A4"
+%HRTitleSetID ""
+%HRTitleSetIDPrefix ""
+%HRTitleSite "Not known"
+%HtmlClubs entity,"https://bridgecomposer.com/suitimg/c.gif"
+%HtmlDiamonds entity,"https://bridgecomposer.com/suitimg/d.gif"
+%HtmlHearts entity,"https://bridgecomposer.com/suitimg/h.gif"
+%HtmlNavBar 0.75,#cfe2f3
+%HtmlSpades entity,"https://bridgecomposer.com/suitimg/s.gif"
+%Margins 1000,1000,1000,1000
+%PaperSize 1,2159,2794,2
+%ParaIndent 0
+%PipColors #000000,#ff0000,#ff0000,#000000
+%PipFont "Symbol","Symbol",2,0xAA,0xA9,0xA8,0xA7
+%ScoreTableColors #e6e6e6,#000000
+%SectionSpacing 0,0,0
+%SelectedBoard 59
+%ShowBoardLabels 2
+%ShowCardTable 2
+%TSTCustomSortOrder Default
+%TSTReport List
+%TSTReportOrder ByNumber
+%TSTReportShade Yes
+%Translate "Rule of 19/20" "hide"
 % 
 % <META name=Generator content="Tournament Calculator">
 % <META name=Version content="1.10.63.35556">
@@ -10,19 +51,11 @@
 [Event "RUNDA 10, SEGMENT 1, STÓŁ A4"]
 [Site "Not known"]
 [Date "2026.12.13"]
-[Round "10"]
-[Room "Open"]
-[HomeTeam "CKiS Skawina"]
-[VisitTeam "8 pików Kraków"]
 [Board "1"]
 [West "Jakub Bukry"]
 [North "Jakub Michalski"]
 [East "Ireneusz Słociński"]
 [South "Bartosz Bańkowski"]
-[OtherNorth "Marek Gnutek"]
-[OtherSouth "Agnieszka Szetela"]
-[OtherWest "Ignacy Kotewicz"]
-[OtherEast "Mateusz Janik"]
 [Dealer "N"]
 [Vulnerable "None"]
 [Deal "N:K943.T8.KJ85.QJ6 AJ7.AQ75.AT94.KT QT62.64.32.87542 85.KJ932.Q76.A93"]
@@ -31,29 +64,56 @@
 [Contract "6H"]
 [Result "11"]
 [Ability "N:26126 E:A7BA7 S:26126 W:A7BA7"]
+[BCFlags "1f"]
+[DoubleDummyTricks "2612626126a7ba7a7ba7"]
+[HomeTeam "CKiS Skawina"]
 [Minimax "4HW-450"]
+[OptimumScore "EW 450"]
+[OtherEast "Mateusz Janik"]
+[OtherNorth "Marek Gnutek"]
+[OtherSouth "Agnieszka Szetela"]
+[OtherWest "Ignacy Kotewicz"]
+[ParContract "EW 4H+1"]
+[Room "Open"]
+[Round "10"]
 [Score "EW -50"]
-{Drugi stół: 4\H W +2, wist \CQ (EW 480)
+{
+
+Drugi stół: 4\H W +2, wist \CQ (EW 480)\n
 WYNIK: +11}
+[VisitTeam "8 pików Kraków"]
 [Play "N"]
 HT
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT  2
+N  S  6
+N  H  1
+N  D  2
+N  C  6
+S NT  2
+S  S  6
+S  H  1
+S  D  2
+S  C  6
+E NT 10
+E  S  7
+E  H 11
+E  D 10
+E  C  7
+W NT 10
+W  S  7
+W  H 11
+W  D 10
+W  C  7
 
 [Event "RUNDA 10, SEGMENT 1, STÓŁ A4"]
 [Site "Not known"]
 [Date "2026.12.13"]
-[Round "10"]
-[Room "Open"]
-[HomeTeam "CKiS Skawina"]
-[VisitTeam "8 pików Kraków"]
 [Board "2"]
 [West "Jakub Bukry"]
 [North "Jakub Michalski"]
 [East "Ireneusz Słociński"]
 [South "Bartosz Bańkowski"]
-[OtherNorth "Marek Gnutek"]
-[OtherSouth "Agnieszka Szetela"]
-[OtherWest "Ignacy Kotewicz"]
-[OtherEast "Mateusz Janik"]
 [Dealer "E"]
 [Vulnerable "NS"]
 [Deal "N:Q8.983.J942.AQJ6 AK92.K72.3.97542 J763.QT6.AQ5.K83 T54.AJ54.KT876.T"]
@@ -62,29 +122,56 @@ HT
 [Contract "1NT"]
 [Result "8"]
 [Ability "N:64456 E:78887 S:64456 W:78887"]
+[BCFlags "1f"]
+[DoubleDummyTricks "64456644567888778887"]
+[HomeTeam "CKiS Skawina"]
 [Minimax "1HW-110"]
+[OptimumScore "EW 110"]
+[OtherEast "Mateusz Janik"]
+[OtherNorth "Marek Gnutek"]
+[OtherSouth "Agnieszka Szetela"]
+[OtherWest "Ignacy Kotewicz"]
+[ParContract "EW 1H+1; EW 1S+1"]
+[Room "Open"]
+[Round "10"]
 [Score "NS 120"]
-{Drugi stół: 1BA N -1, wist \SA (NS -100)
+{
+
+Drugi stół: 1BA N -1, wist \SA (NS -100)\n
 WYNIK: +6}
+[VisitTeam "8 pików Kraków"]
 [Play "E"]
 D3
+[OptimumResultTable "Declarer;Denomination\2R;Result\1R"]
+N NT 6
+N  S 4
+N  H 4
+N  D 5
+N  C 6
+S NT 6
+S  S 4
+S  H 4
+S  D 5
+S  C 6
+E NT 7
+E  S 8
+E  H 8
+E  D 8
+E  C 7
+W NT 7
+W  S 8
+W  H 8
+W  D 8
+W  C 7
 
 [Event "RUNDA 10, SEGMENT 1, STÓŁ A4"]
 [Site "Not known"]
 [Date "2026.12.13"]
-[Round "10"]
-[Room "Open"]
-[HomeTeam "CKiS Skawina"]
-[VisitTeam "8 pików Kraków"]
 [Board "3"]
 [West "Jakub Bukry"]
 [North "Jakub Michalski"]
 [East "Ireneusz Słociński"]
 [South "Bartosz Bańkowski"]
-[OtherNorth "Marek Gnutek"]
-[OtherSouth "Agnieszka Szetela"]
-[OtherWest "Ignacy Kotewicz"]
-[OtherEast "Mateusz Janik"]
 [Dealer "S"]
 [Vulnerable "EW"]
 [Deal "N:Q6.85.T53.AJ7532 AT75.JT632.Q9.T8 K82.A4.AJ8764.K9 J943.KQ97.K2.Q64"]
@@ -93,29 +180,56 @@ D3
 [Contract "3NT"]
 [Result "8"]
 [Ability "N:855AA E:28722 S:855AA W:28722"]
+[BCFlags "1f"]
+[DoubleDummyTricks "855aa855aa2872228722"]
+[HomeTeam "CKiS Skawina"]
 [Minimax "3CS130"]
+[OptimumScore "NS 130"]
+[OtherEast "Mateusz Janik"]
+[OtherNorth "Marek Gnutek"]
+[OtherSouth "Agnieszka Szetela"]
+[OtherWest "Ignacy Kotewicz"]
+[ParContract "NS 3C+1; NS 3D+1"]
+[Room "Open"]
+[Round "10"]
 [Score "NS -50"]
-{Drugi stół: 3BA N -3, wist \H3 (NS -150)
+{
+
+Drugi stół: 3BA N -3, wist \H3 (NS -150)\n
 WYNIK: +3}
+[VisitTeam "8 pików Kraków"]
 [Play "W"]
 HK
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT  8
+N  S  5
+N  H  5
+N  D 10
+N  C 10
+S NT  8
+S  S  5
+S  H  5
+S  D 10
+S  C 10
+E NT  2
+E  S  8
+E  H  7
+E  D  2
+E  C  2
+W NT  2
+W  S  8
+W  H  7
+W  D  2
+W  C  2
 
 [Event "RUNDA 10, SEGMENT 1, STÓŁ A4"]
 [Site "Not known"]
 [Date "2026.12.13"]
-[Round "10"]
-[Room "Open"]
-[HomeTeam "CKiS Skawina"]
-[VisitTeam "8 pików Kraków"]
 [Board "4"]
 [West "Jakub Bukry"]
 [North "Jakub Michalski"]
 [East "Ireneusz Słociński"]
 [South "Bartosz Bańkowski"]
-[OtherNorth "Marek Gnutek"]
-[OtherSouth "Agnieszka Szetela"]
-[OtherWest "Ignacy Kotewicz"]
-[OtherEast "Mateusz Janik"]
 [Dealer "W"]
 [Vulnerable "All"]
 [Deal "N:AQ65.K74.865.732 T873.Q85.AJT4.T4 K2.AJ96.KQ7.QJ96 J94.T32.932.AK85"]
@@ -124,29 +238,56 @@ HK
 [Contract "3NT"]
 [Result "10"]
 [Ability "N:99989 E:44454 S:99989 W:44354"]
+[BCFlags "1f"]
+[DoubleDummyTricks "99989999894445444354"]
+[HomeTeam "CKiS Skawina"]
 [Minimax "3NS600"]
+[OptimumScore "NS 600"]
+[OtherEast "Mateusz Janik"]
+[OtherNorth "Marek Gnutek"]
+[OtherSouth "Agnieszka Szetela"]
+[OtherWest "Ignacy Kotewicz"]
+[ParContract "NS 3N="]
+[Room "Open"]
+[Round "10"]
 [Score "NS 630"]
-{Drugi stół: 3BA S +1, wist \CA (NS 630)
+{
+
+Drugi stół: 3BA S +1, wist \CA (NS 630)\n
 WYNIK: +0}
+[VisitTeam "8 pików Kraków"]
 [Play "W"]
 CA
+[OptimumResultTable "Declarer;Denomination\2R;Result\1R"]
+N NT 9
+N  S 9
+N  H 9
+N  D 8
+N  C 9
+S NT 9
+S  S 9
+S  H 9
+S  D 8
+S  C 9
+E NT 4
+E  S 4
+E  H 4
+E  D 5
+E  C 4
+W NT 4
+W  S 4
+W  H 3
+W  D 5
+W  C 4
 
 [Event "RUNDA 10, SEGMENT 1, STÓŁ A4"]
 [Site "Not known"]
 [Date "2026.12.13"]
-[Round "10"]
-[Room "Open"]
-[HomeTeam "CKiS Skawina"]
-[VisitTeam "8 pików Kraków"]
 [Board "5"]
 [West "Jakub Bukry"]
 [North "Jakub Michalski"]
 [East "Ireneusz Słociński"]
 [South "Bartosz Bańkowski"]
-[OtherNorth "Marek Gnutek"]
-[OtherSouth "Agnieszka Szetela"]
-[OtherWest "Ignacy Kotewicz"]
-[OtherEast "Mateusz Janik"]
 [Dealer "N"]
 [Vulnerable "NS"]
 [Deal "N:82.6.K853.QJ9873 A653.AT7.T9764.6 QJ9.J852.Q.KT542 KT74.KQ943.AJ2.A"]
@@ -155,29 +296,56 @@ CA
 [Contract "4H"]
 [Result "11"]
 [Ability "N:12118 E:9BCC5 S:12118 W:9BCC5"]
+[BCFlags "1f"]
+[DoubleDummyTricks "12118121189bcc59bcc5"]
+[HomeTeam "CKiS Skawina"]
 [Minimax "6HW-980"]
+[OptimumScore "EW 980"]
+[OtherEast "Mateusz Janik"]
+[OtherNorth "Marek Gnutek"]
+[OtherSouth "Agnieszka Szetela"]
+[OtherWest "Ignacy Kotewicz"]
+[ParContract "EW 6H="]
+[Room "Open"]
+[Round "10"]
 [Score "EW 450"]
-{Drugi stół: 4\H W +1, wist \S2 (EW 450)
+{
+
+Drugi stół: 4\H W +1, wist \S2 (EW 450)\n
 WYNIK: +0}
+[VisitTeam "8 pików Kraków"]
 [Play "N"]
 CQ
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT  1
+N  S  2
+N  H  1
+N  D  1
+N  C  8
+S NT  1
+S  S  2
+S  H  1
+S  D  1
+S  C  8
+E NT  9
+E  S 11
+E  H 12
+E  D 12
+E  C  5
+W NT  9
+W  S 11
+W  H 12
+W  D 12
+W  C  5
 
 [Event "RUNDA 10, SEGMENT 1, STÓŁ A4"]
 [Site "Not known"]
 [Date "2026.12.13"]
-[Round "10"]
-[Room "Open"]
-[HomeTeam "CKiS Skawina"]
-[VisitTeam "8 pików Kraków"]
 [Board "6"]
 [West "Jakub Bukry"]
 [North "Jakub Michalski"]
 [East "Ireneusz Słociński"]
 [South "Bartosz Bańkowski"]
-[OtherNorth "Marek Gnutek"]
-[OtherSouth "Agnieszka Szetela"]
-[OtherWest "Ignacy Kotewicz"]
-[OtherEast "Mateusz Janik"]
 [Dealer "E"]
 [Vulnerable "EW"]
 [Deal "N:842.T98.T876.T53 AJ963.A752.9.Q64 .Q64.AKQJ32.AJ72 KQT75.KJ3.54.K98"]
@@ -186,29 +354,56 @@ CQ
 [Contract "2NT"]
 [Result "6"]
 [Ability "N:42386 E:6B957 S:42386 W:6B847"]
+[BCFlags "1f"]
+[DoubleDummyTricks "42386423866b9576b847"]
+[HomeTeam "CKiS Skawina"]
 [Minimax "5SW-650"]
+[OptimumScore "EW 650"]
+[OtherEast "Mateusz Janik"]
+[OtherNorth "Marek Gnutek"]
+[OtherSouth "Agnieszka Szetela"]
+[OtherWest "Ignacy Kotewicz"]
+[ParContract "EW 5S="]
+[Room "Open"]
+[Round "10"]
 [Score "EW -200"]
-{Drugi stół: 5\S E =, wist \DK (EW 650)
+{
+
+Drugi stół: 5\S E =, wist \DK (EW 650)\n
 WYNIK: +13}
+[VisitTeam "8 pików Kraków"]
 [Play "N"]
 D8
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT  4
+N  S  2
+N  H  3
+N  D  8
+N  C  6
+S NT  4
+S  S  2
+S  H  3
+S  D  8
+S  C  6
+E NT  6
+E  S 11
+E  H  9
+E  D  5
+E  C  7
+W NT  6
+W  S 11
+W  H  8
+W  D  4
+W  C  7
 
 [Event "RUNDA 10, SEGMENT 1, STÓŁ A4"]
 [Site "Not known"]
 [Date "2026.12.13"]
-[Round "10"]
-[Room "Open"]
-[HomeTeam "CKiS Skawina"]
-[VisitTeam "8 pików Kraków"]
 [Board "7"]
 [West "Jakub Bukry"]
 [North "Jakub Michalski"]
 [East "Ireneusz Słociński"]
 [South "Bartosz Bańkowski"]
-[OtherNorth "Marek Gnutek"]
-[OtherSouth "Agnieszka Szetela"]
-[OtherWest "Ignacy Kotewicz"]
-[OtherEast "Mateusz Janik"]
 [Dealer "S"]
 [Vulnerable "All"]
 [Deal "N:T32.4.K94.AK9762 AJ876.A63.AJ876. Q9.KQJ7.T53.JT43 K54.T9852.Q2.Q85"]
@@ -217,29 +412,56 @@ D8
 [Contract "4C"]
 [Result "7"]
 [Ability "N:32337 E:7BAA5 S:32337 W:9BAA6"]
+[BCFlags "1f"]
+[DoubleDummyTricks "32337323377baa59baa6"]
+[HomeTeam "CKiS Skawina"]
 [Minimax "4SW-650"]
+[OptimumScore "EW 650"]
+[OtherEast "Mateusz Janik"]
+[OtherNorth "Marek Gnutek"]
+[OtherSouth "Agnieszka Szetela"]
+[OtherWest "Ignacy Kotewicz"]
+[ParContract "EW 4S+1"]
+[Room "Open"]
+[Round "10"]
 [Score "NS -300"]
-{Drugi stół: 3\S E +1, wist \HK (EW 170)
+{
+
+Drugi stół: 3\S E +1, wist \HK (EW 170)\n
 WYNIK: -4}
+[VisitTeam "8 pików Kraków"]
 [Play "E"]
 SA
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT  3
+N  S  2
+N  H  3
+N  D  3
+N  C  7
+S NT  3
+S  S  2
+S  H  3
+S  D  3
+S  C  7
+E NT  7
+E  S 11
+E  H 10
+E  D 10
+E  C  5
+W NT  9
+W  S 11
+W  H 10
+W  D 10
+W  C  6
 
 [Event "RUNDA 10, SEGMENT 1, STÓŁ A4"]
 [Site "Not known"]
 [Date "2026.12.13"]
-[Round "10"]
-[Room "Open"]
-[HomeTeam "CKiS Skawina"]
-[VisitTeam "8 pików Kraków"]
 [Board "8"]
 [West "Jakub Bukry"]
 [North "Jakub Michalski"]
 [East "Ireneusz Słociński"]
 [South "Bartosz Bańkowski"]
-[OtherNorth "Marek Gnutek"]
-[OtherSouth "Agnieszka Szetela"]
-[OtherWest "Ignacy Kotewicz"]
-[OtherEast "Mateusz Janik"]
 [Dealer "W"]
 [Vulnerable "None"]
 [Deal "N:AK6.K3.74.K98764 J975.AT72.8.AQT3 842.Q964.KQ953.2 QT3.J85.AJT62.J5"]
@@ -248,29 +470,56 @@ SA
 [Contract "2C"]
 [Result "6"]
 [Ability "N:55566 E:88877 S:55566 W:88877"]
+[BCFlags "1f"]
+[DoubleDummyTricks "55566555668887788877"]
+[HomeTeam "CKiS Skawina"]
 [Minimax "1NW-120"]
+[OptimumScore "EW 120"]
+[OtherEast "Mateusz Janik"]
+[OtherNorth "Marek Gnutek"]
+[OtherSouth "Agnieszka Szetela"]
+[OtherWest "Ignacy Kotewicz"]
+[ParContract "EW 1N+1"]
+[Room "Open"]
+[Round "10"]
 [Score "NS -100"]
-{Drugi stół: 2BA N -3, wist \S5 (NS -150)
+{
+
+Drugi stół: 2BA N -3, wist \S5 (NS -150)\n
 WYNIK: +2}
+[VisitTeam "8 pików Kraków"]
 [Play "E"]
 D8
+[OptimumResultTable "Declarer;Denomination\2R;Result\1R"]
+N NT 5
+N  S 5
+N  H 5
+N  D 6
+N  C 6
+S NT 5
+S  S 5
+S  H 5
+S  D 6
+S  C 6
+E NT 8
+E  S 8
+E  H 8
+E  D 7
+E  C 7
+W NT 8
+W  S 8
+W  H 8
+W  D 7
+W  C 7
 
 [Event "RUNDA 10, SEGMENT 1, STÓŁ A4"]
 [Site "Not known"]
 [Date "2026.12.13"]
-[Round "10"]
-[Room "Open"]
-[HomeTeam "CKiS Skawina"]
-[VisitTeam "8 pików Kraków"]
 [Board "9"]
 [West "Jakub Bukry"]
 [North "Jakub Michalski"]
 [East "Ireneusz Słociński"]
 [South "Bartosz Bańkowski"]
-[OtherNorth "Marek Gnutek"]
-[OtherSouth "Agnieszka Szetela"]
-[OtherWest "Ignacy Kotewicz"]
-[OtherEast "Mateusz Janik"]
 [Dealer "N"]
 [Vulnerable "EW"]
 [Deal "N:942.KQJ64.T764.J A8653.AT7.2.T932 J.9853.KQ53.A864 KQT7.2.AJ98.KQ75"]
@@ -279,29 +528,56 @@ D8
 [Contract "4HX"]
 [Result "8"]
 [Ability "N:31872 E:8B55A S:31872 W:8B55A"]
+[BCFlags "1f"]
+[DoubleDummyTricks "31872318728b55a8b55a"]
+[HomeTeam "CKiS Skawina"]
 [Minimax "5SW-650"]
+[OptimumScore "EW 650"]
+[OtherEast "Mateusz Janik"]
+[OtherNorth "Marek Gnutek"]
+[OtherSouth "Agnieszka Szetela"]
+[OtherWest "Ignacy Kotewicz"]
+[ParContract "EW 5S="]
+[Room "Open"]
+[Round "10"]
 [Score "NS -300"]
-{Drugi stół: 4\S E +1, wist \H8 (EW 650)
+{
+
+Drugi stół: 4\S E +1, wist \H8 (EW 650)\n
 WYNIK: +8}
+[VisitTeam "8 pików Kraków"]
 [Play "E"]
 D2
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT  3
+N  S  1
+N  H  8
+N  D  7
+N  C  2
+S NT  3
+S  S  1
+S  H  8
+S  D  7
+S  C  2
+E NT  8
+E  S 11
+E  H  5
+E  D  5
+E  C 10
+W NT  8
+W  S 11
+W  H  5
+W  D  5
+W  C 10
 
 [Event "RUNDA 10, SEGMENT 1, STÓŁ A4"]
 [Site "Not known"]
 [Date "2026.12.13"]
-[Round "10"]
-[Room "Open"]
-[HomeTeam "CKiS Skawina"]
-[VisitTeam "8 pików Kraków"]
 [Board "10"]
 [West "Jakub Bukry"]
 [North "Jakub Michalski"]
 [East "Ireneusz Słociński"]
 [South "Bartosz Bańkowski"]
-[OtherNorth "Marek Gnutek"]
-[OtherSouth "Agnieszka Szetela"]
-[OtherWest "Ignacy Kotewicz"]
-[OtherEast "Mateusz Janik"]
 [Dealer "E"]
 [Vulnerable "All"]
 [Deal "N:AK96.J953.AT8.K7 J87.876.Q7652.94 42.KQT4.J43.AJT6 QT53.A2.K9.Q8532"]
@@ -310,91 +586,182 @@ D2
 [Contract "4H"]
 [Result "10"]
 [Ability "N:A9A98 E:34244 S:A9A98 W:34244"]
+[BCFlags "1f"]
+[DoubleDummyTricks "a9a98a9a983424434244"]
+[HomeTeam "CKiS Skawina"]
 [Minimax "3NS630"]
+[OptimumScore "NS 630"]
+[OtherEast "Mateusz Janik"]
+[OtherNorth "Marek Gnutek"]
+[OtherSouth "Agnieszka Szetela"]
+[OtherWest "Ignacy Kotewicz"]
+[ParContract "NS 3N+1"]
+[Room "Open"]
+[Round "10"]
 [Score "NS 620"]
-{Drugi stół: 4\H N -1, wist \C4 (NS -100)
+{
+
+Drugi stół: 4\H N -1, wist \C4 (NS -100)\n
 WYNIK: +12}
+[VisitTeam "8 pików Kraków"]
 [Play "E"]
 C4
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT 10
+N  S  9
+N  H 10
+N  D  9
+N  C  8
+S NT 10
+S  S  9
+S  H 10
+S  D  9
+S  C  8
+E NT  3
+E  S  4
+E  H  2
+E  D  4
+E  C  4
+W NT  3
+W  S  4
+W  H  2
+W  D  4
+W  C  4
 
 [Event "RUNDA 10, SEGMENT 2, STÓŁ A4"]
 [Site "Not known"]
 [Date "2026.12.13"]
-[Round "10"]
-[Room "Open"]
-[HomeTeam "CKiS Skawina"]
-[VisitTeam "8 pików Kraków"]
 [Board "11"]
 [West "Jakub Bukry"]
 [North "Bartosz Bańkowski"]
 [East "Ireneusz Słociński"]
 [South "Marek Jarosz"]
-[OtherNorth "Agnieszka Szetela"]
-[OtherSouth "Marek Gnutek"]
-[OtherWest "Mateusz Janik"]
-[OtherEast "Jakub Michalski"]
 [Dealer "S"]
 [Vulnerable "None"]
-[Deal "N:AJ432.J62.T43.43 QT.T43.K7.QJT652 8.AK8.9652.AK987 K9765.Q975.AQJ8."]
+[Deal "S:8.AK8.9652.AK987 K9765.Q975.AQJ8. AJ432.J62.T43.43 QT.T43.K7.QJT652"]
 [Scoring "Teams"]
 [Declarer "W"]
 [Contract "2SX"]
 [Result "8"]
 [Ability "N:55567 E:78876 S:65567 W:78776"]
+[BCFlags "1f"]
+[DoubleDummyTricks "55567655677887678776"]
+[HomeTeam "CKiS Skawina"]
 [Minimax "2HE-110"]
-[Score "EW 470"]
-{Drugi stół: 2\S W -2, wist \D4 (EW -100)
+[OptimumScore "EW 110"]
+[OtherEast "Jakub Michalski"]
+[OtherNorth "Agnieszka Szetela"]
+[OtherSouth "Marek Gnutek"]
+[OtherWest "Mateusz Janik"]
+[ParContract "E 2H=; EW 2S="]
+[Room "Open"]
+[Round "10"]
+[Score "EW +470"]
+{[MJ] Zakwalifikowałem rękę jako "średniego" trefla, u mnie 2\C wytłumaczone
+jako "drury", nie wydaje mi się abyśmy byli w pozycji sforsowanej i trzeba
+kontrować. Wist pikowy rozwiązywał jedyny potencjalny problem rozgrywającego.
+
+Drugi stół: 2\S W -2, wist \D4 (EW -100)\n
 WYNIK: -11}
+[VisitTeam "8 pików Kraków"]
+[Auction "S"]
+1C 1S 1NT 2C
+X 2D Pass 2S
+Pass Pass X AP
 [Play "N"]
 S3
+[OptimumResultTable "Declarer;Denomination\2R;Result\1R"]
+N NT 5
+N  S 5
+N  H 5
+N  D 6
+N  C 7
+S NT 6
+S  S 5
+S  H 5
+S  D 6
+S  C 7
+E NT 7
+E  S 8
+E  H 8
+E  D 7
+E  C 6
+W NT 7
+W  S 8
+W  H 7
+W  D 7
+W  C 6
 
 [Event "RUNDA 10, SEGMENT 2, STÓŁ A4"]
 [Site "Not known"]
 [Date "2026.12.13"]
-[Round "10"]
-[Room "Open"]
-[HomeTeam "CKiS Skawina"]
-[VisitTeam "8 pików Kraków"]
 [Board "12"]
 [West "Jakub Bukry"]
 [North "Bartosz Bańkowski"]
 [East "Ireneusz Słociński"]
 [South "Marek Jarosz"]
-[OtherNorth "Agnieszka Szetela"]
-[OtherSouth "Marek Gnutek"]
-[OtherWest "Mateusz Janik"]
-[OtherEast "Jakub Michalski"]
 [Dealer "W"]
 [Vulnerable "NS"]
-[Deal "N:AQJT4.A8.KT3.J85 952.K9642.J62.Q6 K876.T73.9.A9732 3.QJ5.AQ8754.KT4"]
+[Deal "W:3.QJ5.AQ8754.KT4 AQJT4.A8.KT3.J85 952.K9642.J62.Q6 K876.T73.9.A9732"]
 [Scoring "Teams"]
 [Declarer "N"]
 [Contract "1NT"]
 [Result "10"]
 [Ability "N:89649 E:54784 S:89649 W:54784"]
+[BCFlags "1f"]
+[DoubleDummyTricks "89649896495478454784"]
+[HomeTeam "CKiS Skawina"]
 [Minimax "3SS140"]
+[OptimumScore "NS 140"]
+[OtherEast "Jakub Michalski"]
+[OtherNorth "Agnieszka Szetela"]
+[OtherSouth "Marek Gnutek"]
+[OtherWest "Mateusz Janik"]
+[ParContract "NS 3S="]
+[Room "Open"]
+[Round "10"]
 [Score "NS 180"]
-{Drugi stół: 4\S N -1, wist \S5 (NS -100)
+{[MJ] Bartek postanawia wejść 1BA, więc jako jedni z nielicznych nie dochodzimy
+do końcówki pikowej co przypadkowo kończy się dobrym wynikiem. Po wiście
+karowym na ściągane piki przeciwnik W wyrzuca trefla więc stąd tyle lew.
+
+Drugi stół: 4\S N -1, wist \S5 (NS -100)\n
 WYNIK: +7}
+[VisitTeam "8 pików Kraków"]
+[Auction "W"]
+1D 1NT AP
 [Play "E"]
 DJ
+[OptimumResultTable "Declarer;Denomination\2R;Result\1R"]
+N NT 8
+N  S 9
+N  H 6
+N  D 4
+N  C 9
+S NT 8
+S  S 9
+S  H 6
+S  D 4
+S  C 9
+E NT 5
+E  S 4
+E  H 7
+E  D 8
+E  C 4
+W NT 5
+W  S 4
+W  H 7
+W  D 8
+W  C 4
 
 [Event "RUNDA 10, SEGMENT 2, STÓŁ A4"]
 [Site "Not known"]
 [Date "2026.12.13"]
-[Round "10"]
-[Room "Open"]
-[HomeTeam "CKiS Skawina"]
-[VisitTeam "8 pików Kraków"]
 [Board "13"]
 [West "Jakub Bukry"]
 [North "Bartosz Bańkowski"]
 [East "Ireneusz Słociński"]
 [South "Marek Jarosz"]
-[OtherNorth "Agnieszka Szetela"]
-[OtherSouth "Marek Gnutek"]
-[OtherWest "Mateusz Janik"]
-[OtherEast "Jakub Michalski"]
 [Dealer "N"]
 [Vulnerable "All"]
 [Deal "N:AQ98.T87.AT6.932 KJ2.Q93.J.AKT754 63.J65.Q98732.Q8 T754.AK42.K54.J6"]
@@ -403,246 +770,512 @@ DJ
 [Contract "3NT"]
 [Result "8"]
 [Ability "N:23262 E:99A6B S:23262 W:BAB7B"]
+[BCFlags "1f"]
+[DoubleDummyTricks "232622326299a6bbab7b"]
+[HomeTeam "CKiS Skawina"]
 [Minimax "3NW-660"]
+[OptimumScore "EW 660"]
+[OtherEast "Jakub Michalski"]
+[OtherNorth "Agnieszka Szetela"]
+[OtherSouth "Marek Gnutek"]
+[OtherWest "Mateusz Janik"]
+[ParContract "W 3N+2"]
+[Room "Open"]
+[Round "10"]
 [Score "EW -100"]
-{Drugi stół: 3BA W =, wist \S8 (EW 600)
-WYNIK: +12}
+{[MJ] Przeciwnik w drugiej lewie gra trefla na impas. Zagraną \DD przepuszcza
+jeden raz i teraz jest ciekawy motyw, bo z jednej strony z ręką Bartka mamy
+obkładkę w ręcę, ale z drugiej przeciwnik nie wstawił króla, więc chyba nie
+powinien mieć \D9 i można rozważyć odblokowanie.
+
+Drugi stół: 3BA W =, wist \S8 (EW 600)\n
+WYNIK: +12
+}
+[VisitTeam "8 pików Kraków"]
+[Auction "N"]
+Pass 1C Pass 1H
+Pass 2C Pass 2NT
+Pass 3NT AP
 [Play "N"]
 S8
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT  2
+N  S  3
+N  H  2
+N  D  6
+N  C  2
+S NT  2
+S  S  3
+S  H  2
+S  D  6
+S  C  2
+E NT  9
+E  S  9
+E  H 10
+E  D  6
+E  C 11
+W NT 11
+W  S 10
+W  H 11
+W  D  7
+W  C 11
 
 [Event "RUNDA 10, SEGMENT 2, STÓŁ A4"]
 [Site "Not known"]
 [Date "2026.12.13"]
-[Round "10"]
-[Room "Open"]
-[HomeTeam "CKiS Skawina"]
-[VisitTeam "8 pików Kraków"]
 [Board "14"]
 [West "Jakub Bukry"]
 [North "Bartosz Bańkowski"]
 [East "Ireneusz Słociński"]
 [South "Marek Jarosz"]
-[OtherNorth "Agnieszka Szetela"]
-[OtherSouth "Marek Gnutek"]
-[OtherWest "Mateusz Janik"]
-[OtherEast "Jakub Michalski"]
 [Dealer "E"]
 [Vulnerable "None"]
-[Deal "N:T43.QT64.Q96.874 AJ6.AK32.AJ84.32 K2.J5.K732.KJT96 Q9875.987.T5.AQ5"]
+[Deal "E:AJ6.AK32.AJ84.32 K2.J5.K732.KJT96 Q9875.987.T5.AQ5 T43.QT64.Q96.874"]
 [Scoring "Teams"]
 [Declarer "E"]
 [Contract "4S"]
 [Result "8"]
 [Ability "N:32445 E:9B998 S:32445 W:9B987"]
+[BCFlags "1f"]
+[DoubleDummyTricks "32445324459b9989b987"]
+[HomeTeam "CKiS Skawina"]
 [Minimax "4SW-450"]
+[OptimumScore "EW 450"]
+[OtherEast "Jakub Michalski"]
+[OtherNorth "Agnieszka Szetela"]
+[OtherSouth "Marek Gnutek"]
+[OtherWest "Mateusz Janik"]
+[ParContract "EW 4S+1"]
+[Room "Open"]
+[Round "10"]
 [Score "EW -100"]
-{Drugi stół: 4\S E =, wist \CJ (EW 420)
-WYNIK: +11}
+{[MJ] Po wiście \HJ przeciwnik skutecznie impasuje trefla, ale następnie po
+wzięciu drugiego kiera (nieudany impas pik) ściąga atuty do końca zamiast
+przebić trefla i przegrywa kontrakt.
+
+Drugi stół: 4\S E =, wist \CJ (EW 420)\n
+WYNIK: +11
+}
+[VisitTeam "8 pików Kraków"]
+[Auction "E"]
+1NT Pass 2H Pass
+2S Pass 2NT Pass
+4S AP
 [Play "S"]
 HJ
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT  3
+N  S  2
+N  H  4
+N  D  4
+N  C  5
+S NT  3
+S  S  2
+S  H  4
+S  D  4
+S  C  5
+E NT  9
+E  S 11
+E  H  9
+E  D  9
+E  C  8
+W NT  9
+W  S 11
+W  H  9
+W  D  8
+W  C  7
 
 [Event "RUNDA 10, SEGMENT 2, STÓŁ A4"]
 [Site "Not known"]
 [Date "2026.12.13"]
-[Round "10"]
-[Room "Open"]
-[HomeTeam "CKiS Skawina"]
-[VisitTeam "8 pików Kraków"]
 [Board "15"]
 [West "Jakub Bukry"]
 [North "Bartosz Bańkowski"]
 [East "Ireneusz Słociński"]
 [South "Marek Jarosz"]
-[OtherNorth "Agnieszka Szetela"]
-[OtherSouth "Marek Gnutek"]
-[OtherWest "Mateusz Janik"]
-[OtherEast "Jakub Michalski"]
 [Dealer "S"]
 [Vulnerable "NS"]
-[Deal "N:K4.2.KJT8752.AT5 Q98752.63.Q93.J8 J3.AQ9754.A.K963 AT6.KJT8.64.Q742"]
+[Deal "S:J3.AQ9754.A.K963 AT6.KJT8.64.Q742 K4.2.KJT8752.AT5 Q98752.63.Q93.J8"]
 [Scoring "Teams"]
 [Declarer "N"]
 [Contract "5D"]
 [Result "11"]
 [Ability "N:669B9 E:36424 S:669B9 W:36424"]
+[BCFlags "1f"]
+[DoubleDummyTricks "669b9669b93642436424"]
+[HomeTeam "CKiS Skawina"]
 [Minimax "5DS600"]
+[OptimumScore "NS 600"]
+[OtherEast "Jakub Michalski"]
+[OtherNorth "Agnieszka Szetela"]
+[OtherSouth "Marek Gnutek"]
+[OtherWest "Mateusz Janik"]
+[ParContract "NS 5D="]
+[Room "Open"]
+[Round "10"]
 [Score "NS 600"]
-{Drugi stół: 3BA N -3, wist \S7 (NS -300)
+{[MJ] Ja zamiast 2\D zdecydowałbym się na inwit 3\D po otwarciu partnera przed
+partią. Przeciwnik W nie mógł powstrzymać się od kontry, a Bartek trafia i
+przenosi na 5\D. Wist \CW bardzo ułatwia (po czerwonym wiście trzeba skorzystać
+z dojścia do stołu żeby zagrać pika do króla, a później ustawić przymus
+kierowo-treflowy na W).
+
+Drugi stół: 3BA N -3, wist \S7 (NS -300)\n
 WYNIK: +14}
+[VisitTeam "8 pików Kraków"]
+[Auction "S"]
+1H Pass 2D Pass
+2H Pass 3D Pass
+3H Pass 4H Pass
+Pass X 5D AP
 [Play "E"]
 CJ
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT  6
+N  S  6
+N  H  9
+N  D 11
+N  C  9
+S NT  6
+S  S  6
+S  H  9
+S  D 11
+S  C  9
+E NT  3
+E  S  6
+E  H  4
+E  D  2
+E  C  4
+W NT  3
+W  S  6
+W  H  4
+W  D  2
+W  C  4
 
 [Event "RUNDA 10, SEGMENT 2, STÓŁ A4"]
 [Site "Not known"]
 [Date "2026.12.13"]
-[Round "10"]
-[Room "Open"]
-[HomeTeam "CKiS Skawina"]
-[VisitTeam "8 pików Kraków"]
 [Board "16"]
 [West "Jakub Bukry"]
 [North "Bartosz Bańkowski"]
 [East "Ireneusz Słociński"]
 [South "Marek Jarosz"]
-[OtherNorth "Agnieszka Szetela"]
-[OtherSouth "Marek Gnutek"]
-[OtherWest "Mateusz Janik"]
-[OtherEast "Jakub Michalski"]
 [Dealer "W"]
 [Vulnerable "EW"]
-[Deal "N:AJ84.KQJ93.A8.82 K95.AT75.KQT63.Q T62.4.9542.KT743 Q73.862.J7.AJ965"]
+[Deal "W:Q73.862.J7.AJ965 AJ84.KQJ93.A8.82 K95.AT75.KQT63.Q T62.4.9542.KT743"]
 [Scoring "Teams"]
 [Declarer "S"]
 [Contract "3C"]
 [Result "6"]
 [Ability "N:56656 E:87776 S:56656 W:87776"]
+[BCFlags "1f"]
+[DoubleDummyTricks "56656566568777687776"]
+[HomeTeam "CKiS Skawina"]
 [Minimax "1NW-120"]
+[OptimumScore "EW 120"]
+[OtherEast "Jakub Michalski"]
+[OtherNorth "Agnieszka Szetela"]
+[OtherSouth "Marek Gnutek"]
+[OtherWest "Mateusz Janik"]
+[ParContract "EW 1N+1"]
+[Room "Open"]
+[Round "10"]
 [Score "NS -150"]
-{Drugi stół: 3\D E -1, wist \H4 (EW -100)
+{[MJ] Wydaje mi się, że z ręką S licytuje się po prostu 3\C zamiast ratunkowych
+2\S? Przeciwnicy puszczają w połowie rozdania jedną lewę, ale nie umiem liczyć
+do 13, więc prędko oddaję ją z powrotem...
+
+Drugi stół: 3\D E -1, wist \H4 (EW -100)\n
 WYNIK: -6}
+[VisitTeam "8 pików Kraków"]
+[Auction "W"]
+Pass 1H 2D Pass
+Pass X Pass 3C
+AP
 [Play "W"]
 DJ
+[OptimumResultTable "Declarer;Denomination\2R;Result\1R"]
+N NT 5
+N  S 6
+N  H 6
+N  D 5
+N  C 6
+S NT 5
+S  S 6
+S  H 6
+S  D 5
+S  C 6
+E NT 8
+E  S 7
+E  H 7
+E  D 7
+E  C 6
+W NT 8
+W  S 7
+W  H 7
+W  D 7
+W  C 6
 
 [Event "RUNDA 10, SEGMENT 2, STÓŁ A4"]
 [Site "Not known"]
 [Date "2026.12.13"]
-[Round "10"]
-[Room "Open"]
-[HomeTeam "CKiS Skawina"]
-[VisitTeam "8 pików Kraków"]
 [Board "17"]
 [West "Jakub Bukry"]
 [North "Bartosz Bańkowski"]
 [East "Ireneusz Słociński"]
 [South "Marek Jarosz"]
-[OtherNorth "Agnieszka Szetela"]
-[OtherSouth "Marek Gnutek"]
-[OtherWest "Mateusz Janik"]
-[OtherEast "Jakub Michalski"]
 [Dealer "N"]
 [Vulnerable "None"]
 [Deal "N:T954.QJ.A642.Q73 K7.A85.KQJT83.A9 AQJ3.KT97642..84 862.3.975.KJT652"]
 [Scoring "Teams"]
 [Declarer "N"]
-[Contract "4H"]
+[Contract "4S"]
 [Result "10"]
 [Ability "N:59A35 E:343A8 S:58A24 W:322A8"]
+[BCFlags "1f"]
+[DoubleDummyTricks "59a3558a24343a8322a8"]
+[HomeTeam "CKiS Skawina"]
 [Minimax "5DXE100"]
+[OptimumScore "EW -100"]
+[OtherEast "Jakub Michalski"]
+[OtherNorth "Agnieszka Szetela"]
+[OtherSouth "Marek Gnutek"]
+[OtherWest "Mateusz Janik"]
+[ParContract "EW 5DX-1"]
+[Room "Open"]
+[Round "10"]
 [Score "NS 420"]
-{Drugi stół: 4\H S =, wist \D7 (NS 420)
+{[MJ] Naprawdę nie wiem co się licytuje po pasie partnera z ręką S w pierwszym
+okrążeniu. Po wiście karowym. Jeszcze trudniej byłoby po otwarciu 1BA jeżeli
+taką odzywkę wybrałby przeciwnik (dla mnie osobiście to jest po prostu silny
+trefl).
+
+Drugi stół: 4\H S =, wist \D7 (NS 420)\n
 WYNIK: +0}
+[VisitTeam "8 pików Kraków"]
+[Auction "N"]
+Pass 1D 1H Pass
+1S 2D 4S AP
 [Play "E"]
 DK
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT  5
+N  S  9
+N  H 10
+N  D  3
+N  C  5
+S NT  5
+S  S  8
+S  H 10
+S  D  2
+S  C  4
+E NT  3
+E  S  4
+E  H  3
+E  D 10
+E  C  8
+W NT  3
+W  S  2
+W  H  2
+W  D 10
+W  C  8
 
 [Event "RUNDA 10, SEGMENT 2, STÓŁ A4"]
 [Site "Not known"]
 [Date "2026.12.13"]
-[Round "10"]
-[Room "Open"]
-[HomeTeam "CKiS Skawina"]
-[VisitTeam "8 pików Kraków"]
 [Board "18"]
 [West "Jakub Bukry"]
 [North "Bartosz Bańkowski"]
 [East "Ireneusz Słociński"]
 [South "Marek Jarosz"]
-[OtherNorth "Agnieszka Szetela"]
-[OtherSouth "Marek Gnutek"]
-[OtherWest "Mateusz Janik"]
-[OtherEast "Jakub Michalski"]
 [Dealer "E"]
 [Vulnerable "NS"]
-[Deal "N:KT63.AKQ.QT76.Q7 J52.53.J43.AKT65 Q98.T764.K852.98 A74.J982.A9.J432"]
+[Deal "E:J52.53.J43.AKT65 Q98.T764.K852.98 A74.J982.A9.J432 KT63.AKQ.QT76.Q7"]
 [Scoring "Teams"]
 [Declarer "N"]
 [Contract "1NT"]
 [Result "6"]
 [Ability "N:68895 E:74548 S:68895 W:74548"]
+[BCFlags "1f"]
+[DoubleDummyTricks "68895688957454874548"]
+[HomeTeam "CKiS Skawina"]
 [Minimax "3DS110"]
+[OptimumScore "NS 110"]
+[OtherEast "Jakub Michalski"]
+[OtherNorth "Agnieszka Szetela"]
+[OtherSouth "Marek Gnutek"]
+[OtherWest "Mateusz Janik"]
+[ParContract "NS 3D="]
+[Room "Open"]
+[Round "10"]
 [Score "NS -100"]
-{Drugi stół: 1BA N -1, wist \C6 (NS -100)
+{[MJ] Po wiście treflowym Bartek ściąga trzy kiery. Wydaje się naturalnie, ale
+jeżeli przeciwnik E pokazał już \CAK to pozostałe asy raczej są u jego
+partnera, więc i tak nie dojdziemy do potencjalnej forty kierowej.
+
+Drugi stół: 1BA N -1, wist \C6 (NS -100)\n
 WYNIK: +0}
+[VisitTeam "8 pików Kraków"]
+[Auction "E"]
+Pass Pass Pass 1NT
+AP
 [Play "E"]
 C6
+[OptimumResultTable "Declarer;Denomination\2R;Result\1R"]
+N NT 6
+N  S 8
+N  H 8
+N  D 9
+N  C 5
+S NT 6
+S  S 8
+S  H 8
+S  D 9
+S  C 5
+E NT 7
+E  S 4
+E  H 5
+E  D 4
+E  C 8
+W NT 7
+W  S 4
+W  H 5
+W  D 4
+W  C 8
 
 [Event "RUNDA 10, SEGMENT 2, STÓŁ A4"]
 [Site "Not known"]
 [Date "2026.12.13"]
-[Round "10"]
-[Room "Open"]
-[HomeTeam "CKiS Skawina"]
-[VisitTeam "8 pików Kraków"]
 [Board "19"]
 [West "Jakub Bukry"]
 [North "Bartosz Bańkowski"]
 [East "Ireneusz Słociński"]
 [South "Marek Jarosz"]
-[OtherNorth "Agnieszka Szetela"]
-[OtherSouth "Marek Gnutek"]
-[OtherWest "Mateusz Janik"]
-[OtherEast "Jakub Michalski"]
 [Dealer "S"]
 [Vulnerable "EW"]
-[Deal "N:J85.872..KQJ9543 64.T9.AKJ98.A876 Q932.AKQ63.6542. AKT7.J54.QT73.T2"]
+[Deal "S:Q932.AKQ63.6542. AKT7.J54.QT73.T2 J85.872..KQJ9543 64.T9.AKJ98.A876"]
 [Scoring "Teams"]
 [Declarer "S"]
 [Contract "4H"]
 [Result "9"]
 [Ability "N:57949 E:86494 S:57949 W:86494"]
+[BCFlags "1f"]
+[DoubleDummyTricks "57949579498649486494"]
+[HomeTeam "CKiS Skawina"]
 [Minimax "3HS140"]
+[OptimumScore "NS 140"]
+[OtherEast "Jakub Michalski"]
+[OtherNorth "Agnieszka Szetela"]
+[OtherSouth "Marek Gnutek"]
+[OtherWest "Mateusz Janik"]
+[ParContract "NS 3H="]
+[Room "Open"]
+[Round "10"]
 [Score "NS -50"]
-{Drugi stół: 4\H S -1, wist \SA (NS -50)
+{[MJ] Osobiście nie podoba mi się odzywka 4\H, ja bardziej skłaniałbym się do
+2\H lub ewentualnie 3\C jako inwit bez fitu. Puściłem analizę dla 10K rozdań i
+partner z reguły w kiery nie bierze nawet 9 lew.
+
+Drugi stół: 4\H S -1, wist \SA (NS -50)\n
 WYNIK: +0}
+[VisitTeam "8 pików Kraków"]
+[Auction "S"]
+1H Pass 4H AP
 [Play "W"]
 SA
+[OptimumResultTable "Declarer;Denomination\2R;Result\1R"]
+N NT 5
+N  S 7
+N  H 9
+N  D 4
+N  C 9
+S NT 5
+S  S 7
+S  H 9
+S  D 4
+S  C 9
+E NT 8
+E  S 6
+E  H 4
+E  D 9
+E  C 4
+W NT 8
+W  S 6
+W  H 4
+W  D 9
+W  C 4
 
 [Event "RUNDA 10, SEGMENT 2, STÓŁ A4"]
 [Site "Not known"]
 [Date "2026.12.13"]
-[Round "10"]
-[Room "Open"]
-[HomeTeam "CKiS Skawina"]
-[VisitTeam "8 pików Kraków"]
 [Board "20"]
 [West "Jakub Bukry"]
 [North "Bartosz Bańkowski"]
 [East "Ireneusz Słociński"]
 [South "Marek Jarosz"]
-[OtherNorth "Agnieszka Szetela"]
-[OtherSouth "Marek Gnutek"]
-[OtherWest "Mateusz Janik"]
-[OtherEast "Jakub Michalski"]
 [Dealer "W"]
 [Vulnerable "All"]
-[Deal "N:J87.K9654.84.KT2 A43.AJ32.J32.Q87 96.QT7.AKQ97.A65 KQT52.8.T65.J943"]
+[Deal "W:KQT52.8.T65.J943 J87.K9654.84.KT2 A43.AJ32.J32.Q87 96.QT7.AKQ97.A65"]
 [Scoring "Teams"]
 [Declarer "S"]
 [Contract "2H"]
 [Result "9"]
 [Ability "N:75986 E:67446 S:75986 W:67446"]
+[BCFlags "1f"]
+[DoubleDummyTricks "75986759866744667446"]
+[HomeTeam "CKiS Skawina"]
 [Minimax "2HS140"]
+[OptimumScore "NS 140"]
+[OtherEast "Jakub Michalski"]
+[OtherNorth "Agnieszka Szetela"]
+[OtherSouth "Marek Gnutek"]
+[OtherWest "Mateusz Janik"]
+[ParContract "NS 2H+1"]
+[Room "Open"]
+[Round "10"]
 [Score "NS 140"]
-{Drugi stół: 2\S W =, wist \D4 (EW 110)
+{[MJ] Przeciwnicy nie interweniują, po wiście trzy razy w piki wyglądało że nie
+dograliśmy końcówki, ale na szczęscie kiery 4-1.
+
+Drugi stół: 2\S W =, wist \D4 (EW 110)\n
 WYNIK: +6}
+[VisitTeam "8 pików Kraków"]
+[Auction "W"]
+Pass Pass 1C 1NT
+Pass 2D Pass 2H
+AP
 [Play "W"]
 SK
+[OptimumResultTable "Declarer;Denomination\2R;Result\1R"]
+N NT 7
+N  S 5
+N  H 9
+N  D 8
+N  C 6
+S NT 7
+S  S 5
+S  H 9
+S  D 8
+S  C 6
+E NT 6
+E  S 7
+E  H 4
+E  D 4
+E  C 6
+W NT 6
+W  S 7
+W  H 4
+W  D 4
+W  C 6
 
 [Event "RUNDA 11, SEGMENT 1, STÓŁ A9"]
 [Site "Not known"]
 [Date "2026.12.13"]
-[Round "11"]
-[Room "Closed"]
-[HomeTeam "Axiom Kraków"]
-[VisitTeam "CKiS Skawina"]
 [Board "1"]
 [West "Marek Jarosz"]
 [North "Halina Glinka"]
 [East "Bartosz Bańkowski"]
 [South "Tomasz Glinka"]
-[OtherNorth "Jakub Michalski"]
-[OtherSouth "Ignacy Kotewicz"]
-[OtherWest "Izabella Żurkowska"]
-[OtherEast "Aleksandra Radło"]
 [Dealer "N"]
 [Vulnerable "None"]
 [Deal "N:6.QT83.Q962.T732 KJ53.J64.85.AK54 AQT92.97.AJ743.J 874.AK52.KT.Q986"]
@@ -651,122 +1284,265 @@ SK
 [Contract "3DX"]
 [Result "10"]
 [Ability "N:56595 E:76848 S:56595 W:76848"]
+[BCFlags "1f"]
+[DoubleDummyTricks "56595565957684876848"]
+[HomeTeam "Axiom Kraków"]
 [Minimax "3HXE100"]
+[OptimumScore "EW -100"]
+[OtherEast "Aleksandra Radło"]
+[OtherNorth "Jakub Michalski"]
+[OtherSouth "Ignacy Kotewicz"]
+[OtherWest "Izabella Żurkowska"]
+[ParContract "EW 3HX-1"]
+[Room "Closed"]
+[Round "11"]
 [Score "NS 570"]
-{Drugi stół: 2\DX S +1, wist \HA (NS 280)
+{[MJ] Bardzo dziwna licytacja S, zastanawiam się czy takie 3\D trzeba
+kontrować. Przeciwnik przebił trefle i piki, a w czterokartowej końcówce na
+zagranego kiera ze stołu Bartek nie wstawia waleta wypuszczając kontrakt. Teraz
+zagrałem \DK na to że Bartek ma waleta i przeciwnik się pomyli, ale to puściło
+nadróbkę.
+
+Drugi stół: 2\DX S +1, wist \HA (NS 280)\n
 WYNIK: -7}
+[VisitTeam "CKiS Skawina"]
+[Auction "N"]
+Pass 1C 1S X
+Pass 1NT 2S X
+Pass Pass 3D Pass
+Pass X AP
 [Play "W"]
-HA
+HA H3 H6 H7
+C6 C2 CK CJ
+C8 C3 CA D3
+S4 S6 S3 SA
+S8 D2 S5 S2
+C9 C7 C4 D4
+S7 D6 SJ S9
+CQ CT C5 D7
+H2 D9 SK ST
+HK H8 H4 H9
+[OptimumResultTable "Declarer;Denomination\2R;Result\1R"]
+N NT 5
+N  S 6
+N  H 5
+N  D 9
+N  C 5
+S NT 5
+S  S 6
+S  H 5
+S  D 9
+S  C 5
+E NT 7
+E  S 6
+E  H 8
+E  D 4
+E  C 8
+W NT 7
+W  S 6
+W  H 8
+W  D 4
+W  C 8
 
 [Event "RUNDA 11, SEGMENT 1, STÓŁ A9"]
 [Site "Not known"]
 [Date "2026.12.13"]
-[Round "11"]
-[Room "Closed"]
-[HomeTeam "Axiom Kraków"]
-[VisitTeam "CKiS Skawina"]
 [Board "2"]
 [West "Marek Jarosz"]
 [North "Halina Glinka"]
 [East "Bartosz Bańkowski"]
 [South "Tomasz Glinka"]
-[OtherNorth "Jakub Michalski"]
-[OtherSouth "Ignacy Kotewicz"]
-[OtherWest "Izabella Żurkowska"]
-[OtherEast "Aleksandra Radło"]
 [Dealer "E"]
 [Vulnerable "NS"]
-[Deal "N:83.AJ9754.AK.A74 AJT9754.8.QJ852. Q62.QT32.T3.T532 K.K6.9764.KQJ986"]
+[Deal "E:AJT9754.8.QJ852. Q62.QT32.T3.T532 K.K6.9764.KQJ986 83.AJ9754.AK.A74"]
 [Scoring "Teams"]
 [Declarer "E"]
 [Contract "4SX"]
 [Result "9"]
 [Ability "N:84725 E:393A6 S:83725 W:594A8"]
+[BCFlags "1f"]
+[DoubleDummyTricks "8472583725393a6594a8"]
+[HomeTeam "Axiom Kraków"]
 [Minimax "3SW-140"]
+[OptimumScore "EW 140"]
+[OtherEast "Aleksandra Radło"]
+[OtherNorth "Jakub Michalski"]
+[OtherSouth "Ignacy Kotewicz"]
+[OtherWest "Izabella Żurkowska"]
+[ParContract "EW 3S="]
+[Room "Closed"]
+[Round "11"]
 [Score "EW -100"]
-{Drugi stół: 4\S E -1, wist \H2 (EW -50)
+{[MJ] Po wzięciu pierwszego kiera przeciwniczka gra \CA, ale niestety na trefle
+nie ma co wyrzucać, więc kontrakt kończy się normalną wpadką -1.
+
+Drugi stół: 4\S E -1, wist \H2 (EW -50)\n
 WYNIK: -2}
+[VisitTeam "CKiS Skawina"]
+[Auction "E"]
+4S Pass Pass X
+AP
 [Play "S"]
 H2
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT  8
+N  S  4
+N  H  7
+N  D  2
+N  C  5
+S NT  8
+S  S  3
+S  H  7
+S  D  2
+S  C  5
+E NT  3
+E  S  9
+E  H  3
+E  D 10
+E  C  6
+W NT  5
+W  S  9
+W  H  4
+W  D 10
+W  C  8
 
 [Event "RUNDA 11, SEGMENT 1, STÓŁ A9"]
 [Site "Not known"]
 [Date "2026.12.13"]
-[Round "11"]
-[Room "Closed"]
-[HomeTeam "Axiom Kraków"]
-[VisitTeam "CKiS Skawina"]
 [Board "3"]
 [West "Marek Jarosz"]
 [North "Halina Glinka"]
 [East "Bartosz Bańkowski"]
 [South "Tomasz Glinka"]
-[OtherNorth "Jakub Michalski"]
-[OtherSouth "Ignacy Kotewicz"]
-[OtherWest "Izabella Żurkowska"]
-[OtherEast "Aleksandra Radło"]
 [Dealer "S"]
 [Vulnerable "EW"]
-[Deal "N:86.753.KQ93.T653 Q52.AKJT8.J84.J4 KT3.642.T65.K982 AJ974.Q9.A72.AQ7"]
+[Deal "S:KT3.642.T65.K982 AJ974.Q9.A72.AQ7 86.753.KQ93.T653 Q52.AKJT8.J84.J4"]
 [Scoring "Teams"]
 [Declarer "W"]
 [Contract "3NT"]
 [Result "10"]
 [Ability "N:00034 E:CCDA9 S:11034 W:CCDA9"]
+[BCFlags "1f"]
+[DoubleDummyTricks "0003411034ccda9ccda9"]
+[HomeTeam "Axiom Kraków"]
 [Minimax "7HW-2210"]
+[OptimumScore "EW 2210"]
+[OtherEast "Aleksandra Radło"]
+[OtherNorth "Jakub Michalski"]
+[OtherSouth "Ignacy Kotewicz"]
+[OtherWest "Izabella Żurkowska"]
+[ParContract "EW 7H="]
+[Room "Closed"]
+[Round "11"]
 [Score "EW 630"]
-{Drugi stół: 4\S W +1, wist \DK (EW 650)
+{[MJ] Po wiście małym karem zamiast wstawić waleta ze stołu gram na pomyłkę
+przeciwnika, że z H9 wstawi figurę. Następnie przepuszczam drugie karo co
+doprowadziłoby do spektakularnej wpadki jakby przeciwnik wyszedł z pięciu i nie
+trafiłbym na który impas zagrać. Ale to nie było to rozdanie, więc 10 lew.
+
+Drugi stół: 4\S W +1, wist \DK (EW 650)\n
 WYNIK: -1}
+[VisitTeam "CKiS Skawina"]
+[Auction "S"]
+Pass 1NT Pass 2D
+Pass 2H Pass 3NT
+AP
 [Play "N"]
 D3
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT  0
+N  S  0
+N  H  0
+N  D  3
+N  C  4
+S NT  1
+S  S  1
+S  H  0
+S  D  3
+S  C  4
+E NT 12
+E  S 12
+E  H 13
+E  D 10
+E  C  9
+W NT 12
+W  S 12
+W  H 13
+W  D 10
+W  C  9
 
 [Event "RUNDA 11, SEGMENT 1, STÓŁ A9"]
 [Site "Not known"]
 [Date "2026.12.13"]
-[Round "11"]
-[Room "Closed"]
-[HomeTeam "Axiom Kraków"]
-[VisitTeam "CKiS Skawina"]
 [Board "4"]
 [West "Marek Jarosz"]
 [North "Halina Glinka"]
 [East "Bartosz Bańkowski"]
 [South "Tomasz Glinka"]
-[OtherNorth "Jakub Michalski"]
-[OtherSouth "Ignacy Kotewicz"]
-[OtherWest "Izabella Żurkowska"]
-[OtherEast "Aleksandra Radło"]
 [Dealer "W"]
 [Vulnerable "All"]
-[Deal "N:65.AKQJ542.82.95 KQT83.9.AQJ975.T AJ42.T83.K63.832 97.76.T4.AKQJ764"]
+[Deal "W:97.76.T4.AKQJ764 65.AKQJ542.82.95 KQT83.9.AQJ975.T AJ42.T83.K63.832"]
 [Scoring "Teams"]
 [Declarer "E"]
 [Contract "5C"]
 [Result "12"]
 [Ability "N:54934 E:58499 S:54934 W:58499"]
+[BCFlags "1f"]
+[DoubleDummyTricks "54934549345849958499"]
+[HomeTeam "Axiom Kraków"]
 [Minimax "3HS140"]
+[OptimumScore "NS 140"]
+[OtherEast "Aleksandra Radło"]
+[OtherNorth "Jakub Michalski"]
+[OtherSouth "Ignacy Kotewicz"]
+[OtherWest "Izabella Żurkowska"]
+[ParContract "NS 3H="]
+[Room "Closed"]
+[Round "11"]
 [Score "EW 620"]
-{Drugi stół: 4\SX E -1, wist \H8 (EW -200)
+{[MJ] Bartek dopatrzył się 11 lew i zalicytował końcówkę. Po wiście treflowym i
+ściągnięciu atutów impas karo się nie udaje, ale przeciwnik wychodzi w pika
+spod asa.\n
+Analiza wskazuje, że najczęsciej będzie 10 lew na trefle, a końcówkę wygrywa
+się tylko w 25% przypadków.
+
+Drugi stół: 4\SX E -1, wist \H8 (EW -200)\n
 WYNIK: +13}
+[VisitTeam "CKiS Skawina"]
+[Auction "W"]
+3NT Pass 5C AP
 [Play "S"]
 C3
+[OptimumResultTable "Declarer;Denomination\2R;Result\1R"]
+N NT 5
+N  S 4
+N  H 9
+N  D 3
+N  C 4
+S NT 5
+S  S 4
+S  H 9
+S  D 3
+S  C 4
+E NT 5
+E  S 8
+E  H 4
+E  D 9
+E  C 9
+W NT 5
+W  S 8
+W  H 4
+W  D 9
+W  C 9
 
 [Event "RUNDA 11, SEGMENT 1, STÓŁ A9"]
 [Site "Not known"]
 [Date "2026.12.13"]
-[Round "11"]
-[Room "Closed"]
-[HomeTeam "Axiom Kraków"]
-[VisitTeam "CKiS Skawina"]
 [Board "5"]
 [West "Marek Jarosz"]
 [North "Halina Glinka"]
 [East "Bartosz Bańkowski"]
 [South "Tomasz Glinka"]
-[OtherNorth "Jakub Michalski"]
-[OtherSouth "Ignacy Kotewicz"]
-[OtherWest "Izabella Żurkowska"]
-[OtherEast "Aleksandra Radło"]
 [Dealer "N"]
 [Vulnerable "NS"]
 [Deal "N:82.A2.AKJ9864.A7 QT9643.KQ53..KQJ AK75.T964.5.9542 J.J87.QT732.T863"]
@@ -775,122 +1551,249 @@ C3
 [Contract "3D"]
 [Result "8"]
 [Ability "N:75696 E:57747 S:75596 W:57747"]
+[BCFlags "1f"]
+[DoubleDummyTricks "75696755965774757747"]
+[HomeTeam "Axiom Kraków"]
 [Minimax "3DS110"]
+[OptimumScore "NS 110"]
+[OtherEast "Aleksandra Radło"]
+[OtherNorth "Jakub Michalski"]
+[OtherSouth "Ignacy Kotewicz"]
+[OtherWest "Izabella Żurkowska"]
+[ParContract "NS 3D="]
+[Room "Closed"]
+[Round "11"]
 [Score "NS -100"]
-{Drugi stół: 3BA S -1, wist \SJ (NS -100)
-WYNIK: +0}
+{Po wiście przeciwniczka postanawia zagrać dwa razy pika, więc przebijam i już
+nie można wygrać kontraktu.
+
+Drugi stół: 3BA S -1, wist \SJ (NS -100)WYNIK: +0}
+[VisitTeam "CKiS Skawina"]
+[Auction "N"]
+1D 1S X Pass
+3D AP
 [Play "E"]
 CK
+[OptimumResultTable "Declarer;Denomination\2R;Result\1R"]
+N NT 7
+N  S 5
+N  H 6
+N  D 9
+N  C 6
+S NT 7
+S  S 5
+S  H 5
+S  D 9
+S  C 6
+E NT 5
+E  S 7
+E  H 7
+E  D 4
+E  C 7
+W NT 5
+W  S 7
+W  H 7
+W  D 4
+W  C 7
 
 [Event "RUNDA 11, SEGMENT 1, STÓŁ A9"]
 [Site "Not known"]
 [Date "2026.12.13"]
-[Round "11"]
-[Room "Closed"]
-[HomeTeam "Axiom Kraków"]
-[VisitTeam "CKiS Skawina"]
 [Board "6"]
 [West "Marek Jarosz"]
 [North "Halina Glinka"]
 [East "Bartosz Bańkowski"]
 [South "Tomasz Glinka"]
-[OtherNorth "Jakub Michalski"]
-[OtherSouth "Ignacy Kotewicz"]
-[OtherWest "Izabella Żurkowska"]
-[OtherEast "Aleksandra Radło"]
 [Dealer "E"]
 [Vulnerable "EW"]
-[Deal "N:2.QJ943.J632.962 987.AK86.Q975.A5 QJ543.5.AKT.KQT7 AKT6.T72.84.J843"]
+[Deal "E:987.AK86.Q975.A5 QJ543.5.AKT.KQT7 AKT6.T72.84.J843 2.QJ943.J632.962"]
 [Scoring "Teams"]
 [Declarer "S"]
 [Contract "2S"]
 [Result "5"]
 [Ability "N:55666 E:87766 S:56666 W:87766"]
+[BCFlags "1f"]
+[DoubleDummyTricks "55666566668776687766"]
+[HomeTeam "Axiom Kraków"]
 [Minimax "1NW-120"]
+[OptimumScore "EW 120"]
+[OtherEast "Aleksandra Radło"]
+[OtherNorth "Jakub Michalski"]
+[OtherSouth "Ignacy Kotewicz"]
+[OtherWest "Izabella Żurkowska"]
+[ParContract "EW 1N+1"]
+[Room "Closed"]
+[Round "11"]
 [Score "NS -150"]
-{Drugi stół: 2\H W -3, wist \S2 (EW -300)
-WYNIK: +10}
+{[MJ] Przeciwnik nie chciał odpuścić rozdania, trochę bałem się kontrować, ale
+tym razem nie mieli gdzie uciekać. Na drugim stole dziwny kontrakt, również bez
+kontry.
+
+Drugi stół: 2\H W -3, wist \S2 (EW -300) WYNIK: +10}
+[VisitTeam "CKiS Skawina"]
+[Auction "E"]
+1C 1S 1NT Pass
+Pass 2S AP
 [Play "W"]
 C3
+[OptimumResultTable "Declarer;Denomination\2R;Result\1R"]
+N NT 5
+N  S 5
+N  H 6
+N  D 6
+N  C 6
+S NT 5
+S  S 6
+S  H 6
+S  D 6
+S  C 6
+E NT 8
+E  S 7
+E  H 7
+E  D 6
+E  C 6
+W NT 8
+W  S 7
+W  H 7
+W  D 6
+W  C 6
 
 [Event "RUNDA 11, SEGMENT 1, STÓŁ A9"]
 [Site "Not known"]
 [Date "2026.12.13"]
-[Round "11"]
-[Room "Closed"]
-[HomeTeam "Axiom Kraków"]
-[VisitTeam "CKiS Skawina"]
 [Board "7"]
 [West "Marek Jarosz"]
 [North "Halina Glinka"]
 [East "Bartosz Bańkowski"]
 [South "Tomasz Glinka"]
-[OtherNorth "Jakub Michalski"]
-[OtherSouth "Ignacy Kotewicz"]
-[OtherWest "Izabella Żurkowska"]
-[OtherEast "Aleksandra Radło"]
 [Dealer "S"]
 [Vulnerable "All"]
-[Deal "N:A2.Q73.J5.KQ9853 54.T62.AQ843.T42 KJT98.AKJ5.T92.A Q763.984.K76.J76"]
+[Deal "S:KJT98.AKJ5.T92.A Q763.984.K76.J76 A2.Q73.J5.KQ9853 54.T62.AQ843.T42"]
 [Scoring "Teams"]
 [Declarer "N"]
 [Contract "3NT"]
 [Result "12"]
 [Ability "N:8AB8B E:01040 S:8AB8B W:01040"]
+[BCFlags "1f"]
+[DoubleDummyTricks "8ab8b8ab8b0104001040"]
+[HomeTeam "Axiom Kraków"]
 [Minimax "4HS650"]
+[OptimumScore "NS 650"]
+[OtherEast "Aleksandra Radło"]
+[OtherNorth "Jakub Michalski"]
+[OtherSouth "Ignacy Kotewicz"]
+[OtherWest "Izabella Żurkowska"]
+[ParContract "NS 4H+1"]
+[Room "Closed"]
+[Round "11"]
 [Score "NS 690"]
-{Drugi stół: 3BA S +1, wist \D6 (NS 630)
-WYNIK: -2}
+{[MJ] Dziwna licytacja przeciwników, ale w rezultacie nie ma wistu karowego. Na
+drugim stole kontrakt grany z drugiej ręki, ale przeciwnicy blokują kolor.
+
+Drugi stół: 3BA S +1, wist \D6 (NS 630) WYNIK: -2}
+[VisitTeam "CKiS Skawina"]
+[Auction "S"]
+1S Pass 2C Pass
+2D Pass 2NT Pass
+3H Pass 3NT AP
 [Play "E"]
 H6
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT  8
+N  S 10
+N  H 11
+N  D  8
+N  C 11
+S NT  8
+S  S 10
+S  H 11
+S  D  8
+S  C 11
+E NT  0
+E  S  1
+E  H  0
+E  D  4
+E  C  0
+W NT  0
+W  S  1
+W  H  0
+W  D  4
+W  C  0
 
 [Event "RUNDA 11, SEGMENT 1, STÓŁ A9"]
 [Site "Not known"]
 [Date "2026.12.13"]
-[Round "11"]
-[Room "Closed"]
-[HomeTeam "Axiom Kraków"]
-[VisitTeam "CKiS Skawina"]
 [Board "8"]
 [West "Marek Jarosz"]
 [North "Halina Glinka"]
 [East "Bartosz Bańkowski"]
 [South "Tomasz Glinka"]
-[OtherNorth "Jakub Michalski"]
-[OtherSouth "Ignacy Kotewicz"]
-[OtherWest "Izabella Żurkowska"]
-[OtherEast "Aleksandra Radło"]
 [Dealer "W"]
 [Vulnerable "None"]
-[Deal "N:AT98.QJ.AT7.A764 J763.98732.4.953 54.A65.KQ653.KQ8 KQ2.KT4.J982.JT2"]
+[Deal "W:KQ2.KT4.J982.JT2 AT98.QJ.AT7.A764 J763.98732.4.953 54.A65.KQ653.KQ8"]
 [Scoring "Teams"]
 [Declarer "S"]
 [Contract "5D"]
 [Result "11"]
 [Ability "N:B98CB E:13511 S:B98CB W:13511"]
+[BCFlags "1f"]
+[DoubleDummyTricks "b98cbb98cb1351113511"]
+[HomeTeam "Axiom Kraków"]
 [Minimax "6DS920"]
+[OptimumScore "NS 920"]
+[OtherEast "Aleksandra Radło"]
+[OtherNorth "Jakub Michalski"]
+[OtherSouth "Ignacy Kotewicz"]
+[OtherWest "Izabella Żurkowska"]
+[ParContract "NS 6D="]
+[Room "Closed"]
+[Round "11"]
 [Score "NS 400"]
-{Drugi stół: 3BA N +2, wist \H9 (NS 460)
-WYNIK: +2}
+{[MJ] Nie wiem czy lepiej licytować 2\S czy po prostu kontrę, bo tak naprawdę
+wisty w oba kolory starsze są dla mnie okej. Bartek postanawia namieszać w
+rozdaniu (co w naszej sytuacji taktycznej nie do końca jest potrzebne), co z
+jednej strony doprowadza przeciwników do gorszego kontraktu, ale jednocześnie
+naprowadza na impas waleta karo (i to też robi przeciwnik).
+
+Drugi stół: 3BA N +2, wist \H9 (NS 460) WYNIK: +2}
+[VisitTeam "CKiS Skawina"]
+[Auction "W"]
+Pass 1C 2C =1= 2D
+2S 3D Pass 5D
+AP
+[Note "1: stare 54+"]
 [Play "W"]
 SK
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT 11
+N  S  9
+N  H  8
+N  D 12
+N  C 11
+S NT 11
+S  S  9
+S  H  8
+S  D 12
+S  C 11
+E NT  1
+E  S  3
+E  H  5
+E  D  1
+E  C  1
+W NT  1
+W  S  3
+W  H  5
+W  D  1
+W  C  1
 
 [Event "RUNDA 11, SEGMENT 1, STÓŁ A9"]
 [Site "Not known"]
 [Date "2026.12.13"]
-[Round "11"]
-[Room "Closed"]
-[HomeTeam "Axiom Kraków"]
-[VisitTeam "CKiS Skawina"]
 [Board "9"]
 [West "Marek Jarosz"]
 [North "Halina Glinka"]
 [East "Bartosz Bańkowski"]
 [South "Tomasz Glinka"]
-[OtherNorth "Jakub Michalski"]
-[OtherSouth "Ignacy Kotewicz"]
-[OtherWest "Izabella Żurkowska"]
-[OtherEast "Aleksandra Radło"]
 [Dealer "N"]
 [Vulnerable "EW"]
 [Deal "N:85.92.KJ9872.QT3 A962.AKQ7.A.A986 QT743.J854.Q53.2 KJ.T63.T64.KJ754"]
@@ -899,122 +1802,250 @@ SK
 [Contract "6C"]
 [Result "12"]
 [Ability "N:23251 E:9AB7C S:23251 W:9AB7C"]
+[BCFlags "1f"]
+[DoubleDummyTricks "23251232519ab7c9ab7c"]
+[HomeTeam "Axiom Kraków"]
 [Minimax "6CW-1370"]
+[OptimumScore "EW 1370"]
+[OtherEast "Aleksandra Radło"]
+[OtherNorth "Jakub Michalski"]
+[OtherSouth "Ignacy Kotewicz"]
+[OtherWest "Izabella Żurkowska"]
+[ParContract "EW 6C="]
+[Room "Closed"]
+[Round "11"]
 [Score "EW 1370"]
-{Drugi stół: 5\C W =, wist \H2 (EW 600)
-WYNIK: +13}
+{[MJ] Wydaje mi się że Bartek trafia odzywkę, ja zadowoliłbym się 3BA. Po
+wiście pikowym walet bierze lewę i zostaje zagramy \CK, więc rozdanie się za
+chwilę kończy. Przegrać możemy tylko przy podziale trefli 4-0 i wydaje mi się,
+że w tej sytuacji kiedy dostaliśmy lewę pikową zagranie małego trefla do \C9
+gwarantuje zwycięstwo.
+
+Drugi stół: 5\C W =, wist \H2 (EW 600) WYNIK: +13
+}
+[VisitTeam "CKiS Skawina"]
+[Auction "N"]
+Pass 1C Pass 1NT
+Pass 4NT Pass 5C
+Pass 6C AP
 [Play "S"]
 S4
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT  2
+N  S  3
+N  H  2
+N  D  5
+N  C  1
+S NT  2
+S  S  3
+S  H  2
+S  D  5
+S  C  1
+E NT  9
+E  S 10
+E  H 11
+E  D  7
+E  C 12
+W NT  9
+W  S 10
+W  H 11
+W  D  7
+W  C 12
 
 [Event "RUNDA 11, SEGMENT 1, STÓŁ A9"]
 [Site "Not known"]
 [Date "2026.12.13"]
-[Round "11"]
-[Room "Closed"]
-[HomeTeam "Axiom Kraków"]
-[VisitTeam "CKiS Skawina"]
 [Board "10"]
 [West "Marek Jarosz"]
 [North "Halina Glinka"]
 [East "Bartosz Bańkowski"]
 [South "Tomasz Glinka"]
-[OtherNorth "Jakub Michalski"]
-[OtherSouth "Ignacy Kotewicz"]
-[OtherWest "Izabella Żurkowska"]
-[OtherEast "Aleksandra Radło"]
 [Dealer "E"]
 [Vulnerable "All"]
-[Deal "N:KT9.AJT.K.JT9753 A872.3.QT72.AQ86 5.987542.A9643.K QJ643.KQ6.J85.42"]
+[Deal "E:A872.3.QT72.AQ86 5.987542.A9643.K QJ643.KQ6.J85.42 KT9.AJT.K.JT9753"]
 [Scoring "Teams"]
 [Declarer "N"]
 [Contract "2CX"]
 [Result "7"]
 [Ability "N:64A67 E:79366 S:64A67 W:79366"]
+[BCFlags "1f"]
+[DoubleDummyTricks "64a6764a677936679366"]
+[HomeTeam "Axiom Kraków"]
 [Minimax "4SXE200"]
+[OptimumScore "EW -200"]
+[OtherEast "Aleksandra Radło"]
+[OtherNorth "Jakub Michalski"]
+[OtherSouth "Ignacy Kotewicz"]
+[OtherWest "Izabella Żurkowska"]
+[ParContract "EW 4SX-1"]
+[Room "Closed"]
+[Round "11"]
 [Score "NS -200"]
-{Drugi stół: 2\S W +1, wist \CJ (EW 140)
-WYNIK: +2}
+{[MJ] W tym rozdaniu Bartek z niewiadomych przyczyn nie popiera pików tylko
+licytuje pasa. Na szczęscie przeciwnicy nie uciekają. Po wiście kierowym
+przeciwniczka odblokowuje \DK i gra małego pika. Teraz już jest bez dwóch,
+przebitka kierowa i \CA, ale Bartek chyba obawia się że w ręce N zostało
+jeszcze jedno karo i nerwowo ściąga \SA.
+
+Drugi stół: 2\S W +1, wist \CJ (EW 140) WYNIK: +2}
+[VisitTeam "CKiS Skawina"]
+[Auction "E"]
+1D Pass 1S 2C
+Pass Pass X AP
 [Play "E"]
 H3
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT  6
+N  S  4
+N  H 10
+N  D  6
+N  C  7
+S NT  6
+S  S  4
+S  H 10
+S  D  6
+S  C  7
+E NT  7
+E  S  9
+E  H  3
+E  D  6
+E  C  6
+W NT  7
+W  S  9
+W  H  3
+W  D  6
+W  C  6
 
 [Event "RUNDA 11, SEGMENT 2, STÓŁ A9"]
 [Site "Not known"]
 [Date "2026.12.13"]
-[Round "11"]
-[Room "Closed"]
-[HomeTeam "Axiom Kraków"]
-[VisitTeam "CKiS Skawina"]
 [Board "11"]
 [West "Marek Jarosz"]
 [North "Halina Glinka"]
 [East "Bartosz Bańkowski"]
 [South "Tomasz Glinka"]
-[OtherNorth "Mateusz Janik"]
-[OtherSouth "Ignacy Kotewicz"]
-[OtherWest "Izabella Żurkowska"]
-[OtherEast "Aleksandra Radło"]
 [Dealer "S"]
 [Vulnerable "None"]
-[Deal "N:K9.QT87.T9432.T3 A542.64.AJ76.982 QT86.K2.KQ.KQJ54 J73.AJ953.85.A76"]
+[Deal "S:QT86.K2.KQ.KQJ54 J73.AJ953.85.A76 K9.QT87.T9432.T3 A542.64.AJ76.982"]
 [Scoring "Teams"]
 [Declarer "S"]
 [Contract "2C"]
 [Result "7"]
 [Ability "N:87779 E:56564 S:87779 W:56664"]
+[BCFlags "1f"]
+[DoubleDummyTricks "87779877795656456664"]
+[HomeTeam "Axiom Kraków"]
 [Minimax "1NS120"]
+[OptimumScore "NS 120"]
+[OtherEast "Aleksandra Radło"]
+[OtherNorth "Mateusz Janik"]
+[OtherSouth "Ignacy Kotewicz"]
+[OtherWest "Izabella Żurkowska"]
+[ParContract "NS 1N+1"]
+[Room "Closed"]
+[Round "11"]
 [Score "NS -50"]
-{Drugi stół: 1BA S +1, wist \H5 (NS 120)
+{[MJ] Przeciwnik otwiera solidnego Precisiona, ale zaczyna od ściągnięcia
+atutów, a w końcówce wyrzuca zła kartę z dziadka, więc roluje kontrakt.
+
+Drugi stół: 1BA S +1, wist \H5 (NS 120)\n
 WYNIK: +5}
+[VisitTeam "CKiS Skawina"]
+[Auction "S"]
+2C AP
 [Play "W"]
 D5
+[OptimumResultTable "Declarer;Denomination\2R;Result\1R"]
+N NT 8
+N  S 7
+N  H 7
+N  D 7
+N  C 9
+S NT 8
+S  S 7
+S  H 7
+S  D 7
+S  C 9
+E NT 5
+E  S 6
+E  H 5
+E  D 6
+E  C 4
+W NT 5
+W  S 6
+W  H 6
+W  D 6
+W  C 4
 
 [Event "RUNDA 11, SEGMENT 2, STÓŁ A9"]
 [Site "Not known"]
 [Date "2026.12.13"]
-[Round "11"]
-[Room "Closed"]
-[HomeTeam "Axiom Kraków"]
-[VisitTeam "CKiS Skawina"]
 [Board "12"]
 [West "Marek Jarosz"]
 [North "Halina Glinka"]
 [East "Bartosz Bańkowski"]
 [South "Tomasz Glinka"]
-[OtherNorth "Mateusz Janik"]
-[OtherSouth "Ignacy Kotewicz"]
-[OtherWest "Izabella Żurkowska"]
-[OtherEast "Aleksandra Radło"]
 [Dealer "W"]
 [Vulnerable "NS"]
-[Deal "N:J74.AK97.Q85.QT3 AT853.J.KJ2.8752 2.Q8643.T976.KJ6 KQ96.T52.A43.A94"]
+[Deal "W:KQ96.T52.A43.A94 J74.AK97.Q85.QT3 AT853.J.KJ2.8752 2.Q8643.T976.KJ6"]
 [Scoring "Teams"]
 [Declarer "S"]
 [Contract "3H"]
 [Result "8"]
 [Ability "N:43863 E:8A579 S:43863 W:8A579"]
+[BCFlags "1f"]
+[DoubleDummyTricks "43863438638a5798a579"]
+[HomeTeam "Axiom Kraków"]
 [Minimax "4SW-420"]
+[OptimumScore "EW 420"]
+[OtherEast "Aleksandra Radło"]
+[OtherNorth "Mateusz Janik"]
+[OtherSouth "Ignacy Kotewicz"]
+[OtherWest "Izabella Żurkowska"]
+[ParContract "EW 4S="]
+[Room "Closed"]
+[Round "11"]
 [Score "NS -100"]
-{Drugi stół: 2\S E +2, wist \H4 (EW 170)
-WYNIK: -2}
+{[MJ] Z niewiadomych przyczyn Bartek nie licytuje wyżej. Końcówka jest nie do
+wylicytowania, ale 3\S to normalny kontrakt.
+
+Drugi stół: 2\S E +2, wist \H4 (EW 170)WYNIK: -2}
+[VisitTeam "CKiS Skawina"]
+[Auction "W"]
+1C X 1S 2H
+2S 3H AP
 [Play "W"]
 SK
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT  4
+N  S  3
+N  H  8
+N  D  6
+N  C  3
+S NT  4
+S  S  3
+S  H  8
+S  D  6
+S  C  3
+E NT  8
+E  S 10
+E  H  5
+E  D  7
+E  C  9
+W NT  8
+W  S 10
+W  H  5
+W  D  7
+W  C  9
 
 [Event "RUNDA 11, SEGMENT 2, STÓŁ A9"]
 [Site "Not known"]
 [Date "2026.12.13"]
-[Round "11"]
-[Room "Closed"]
-[HomeTeam "Axiom Kraków"]
-[VisitTeam "CKiS Skawina"]
 [Board "13"]
 [West "Marek Jarosz"]
 [North "Halina Glinka"]
 [East "Bartosz Bańkowski"]
 [South "Tomasz Glinka"]
-[OtherNorth "Mateusz Janik"]
-[OtherSouth "Ignacy Kotewicz"]
-[OtherWest "Izabella Żurkowska"]
-[OtherEast "Aleksandra Radło"]
 [Dealer "N"]
 [Vulnerable "All"]
 [Deal "N:AT753.T9.64.Q985 KQ.AQ843.732.KT7 J4.KJ2.AKJ85.A42 9862.765.QT9.J63"]
@@ -1023,122 +2054,257 @@ SK
 [Contract "2NT"]
 [Result "5"]
 [Ability "N:99799 E:44544 S:99799 W:44544"]
+[BCFlags "1f"]
+[DoubleDummyTricks "99799997994454444544"]
+[HomeTeam "Axiom Kraków"]
 [Minimax "3NS600"]
+[OptimumScore "NS 600"]
+[OtherEast "Aleksandra Radło"]
+[OtherNorth "Mateusz Janik"]
+[OtherSouth "Ignacy Kotewicz"]
+[OtherWest "Izabella Żurkowska"]
+[ParContract "NS 3N="]
+[Room "Closed"]
+[Round "11"]
 [Score "NS -300"]
-{Drugi stół: 2\S S -1, wist \H5 (NS -100)
-WYNIK: +5}
+{[MJ] Przeciwnik dwa razy impasuje pika i cały czas gra z ręki, więc
+ostatecznie przegrywa bez wielu.
+
+Drugi stół: 2\S S -1, wist \H5 (NS -100)WYNIK: +5}
+[VisitTeam "CKiS Skawina"]
+[Auction "N"]
+Pass 1H 2D Pass
+2S Pass 2NT AP
 [Play "W"]
 H6
+[OptimumResultTable "Declarer;Denomination\2R;Result\1R"]
+N NT 9
+N  S 9
+N  H 7
+N  D 9
+N  C 9
+S NT 9
+S  S 9
+S  H 7
+S  D 9
+S  C 9
+E NT 4
+E  S 4
+E  H 5
+E  D 4
+E  C 4
+W NT 4
+W  S 4
+W  H 5
+W  D 4
+W  C 4
 
 [Event "RUNDA 11, SEGMENT 2, STÓŁ A9"]
 [Site "Not known"]
 [Date "2026.12.13"]
-[Round "11"]
-[Room "Closed"]
-[HomeTeam "Axiom Kraków"]
-[VisitTeam "CKiS Skawina"]
 [Board "14"]
 [West "Marek Jarosz"]
 [North "Halina Glinka"]
 [East "Bartosz Bańkowski"]
 [South "Tomasz Glinka"]
-[OtherNorth "Mateusz Janik"]
-[OtherSouth "Ignacy Kotewicz"]
-[OtherWest "Izabella Żurkowska"]
-[OtherEast "Aleksandra Radło"]
 [Dealer "E"]
 [Vulnerable "None"]
-[Deal "N:K764.4.AT832.T95 AT985.J.KQ6.K873 Q.K987532.95.642 J32.AQT6.J74.AQJ"]
+[Deal "E:AT985.J.KQ6.K873 Q.K987532.95.642 J32.AQT6.J74.AQJ K764.4.AT832.T95"]
 [Scoring "Teams"]
 [Declarer "S"]
 [Contract "3HX"]
 [Result "5"]
 [Ability "N:22442 E:BB89B S:22442 W:BB89B"]
+[BCFlags "1f"]
+[DoubleDummyTricks "2244222442bb89bbb89b"]
+[HomeTeam "Axiom Kraków"]
 [Minimax "3NW-460"]
+[OptimumScore "EW 460"]
+[OtherEast "Aleksandra Radło"]
+[OtherNorth "Mateusz Janik"]
+[OtherSouth "Ignacy Kotewicz"]
+[OtherWest "Izabella Żurkowska"]
+[ParContract "EW 3N+2"]
+[Room "Closed"]
+[Round "11"]
 [Score "NS -800"]
-{Drugi stół: 4\S E +1, wist \D5 (EW 450)
+{[MJ] Przeciwnik postanawia podarować nam 800.
+
+Drugi stół: 4\S E +1, wist \D5 (EW 450)\n
 WYNIK: +8}
+[VisitTeam "CKiS Skawina"]
+[Auction "E"]
+1S Pass 2C Pass
+2S Pass 2NT Pass
+3C 3H X AP
 [Play "W"]
 S3
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT  2
+N  S  2
+N  H  4
+N  D  4
+N  C  2
+S NT  2
+S  S  2
+S  H  4
+S  D  4
+S  C  2
+E NT 11
+E  S 11
+E  H  8
+E  D  9
+E  C 11
+W NT 11
+W  S 11
+W  H  8
+W  D  9
+W  C 11
 
 [Event "RUNDA 11, SEGMENT 2, STÓŁ A9"]
 [Site "Not known"]
 [Date "2026.12.13"]
-[Round "11"]
-[Room "Closed"]
-[HomeTeam "Axiom Kraków"]
-[VisitTeam "CKiS Skawina"]
 [Board "15"]
 [West "Marek Jarosz"]
 [North "Halina Glinka"]
 [East "Bartosz Bańkowski"]
 [South "Tomasz Glinka"]
-[OtherNorth "Mateusz Janik"]
-[OtherSouth "Ignacy Kotewicz"]
-[OtherWest "Izabella Żurkowska"]
-[OtherEast "Aleksandra Radło"]
 [Dealer "S"]
 [Vulnerable "NS"]
-[Deal "N:KJT96.J54.QJ76.5 AQ8.632.K9432.J8 75.KT987.T.KT742 432.AQ.A85.AQ963"]
+[Deal "S:75.KT987.T.KT742 432.AQ.A85.AQ963 KJT96.J54.QJ76.5 AQ8.632.K9432.J8"]
 [Scoring "Teams"]
 [Declarer "W"]
 [Contract "3NT"]
 [Result "9"]
 [Ability "N:24423 E:B98BA S:24523 W:B98BA"]
+[BCFlags "1f"]
+[DoubleDummyTricks "2442324523b98bab98ba"]
+[HomeTeam "Axiom Kraków"]
 [Minimax "3NW-460"]
+[OptimumScore "EW 460"]
+[OtherEast "Aleksandra Radło"]
+[OtherNorth "Mateusz Janik"]
+[OtherSouth "Ignacy Kotewicz"]
+[OtherWest "Izabella Żurkowska"]
+[ParContract "EW 3N+2"]
+[Room "Closed"]
+[Round "11"]
 [Score "EW 400"]
-{Drugi stół: 3BA E -2, wist \HT (EW -100)
+{[MJ] Nie wiem jak to się powinno rozgrywać poprawnie, ale na razie zaczynam od
+zabicia \SA i zagrania kara do \DA i po wyskoczeniu 10 małego kara do \D9 która
+bierze lewę. Przeciwnik S wyrzuca trefla, więc teraz gram \CW i po wstawieniu
+\CK powinienem po prostu przepuścić.\n
+Zamiast tego gram trefle z góry, ale na szczęście impas kier wychodzi. Okazuje
+się, że \SK był cały czas u N, więc musiałbym się dużo bardziej postarać żeby
+przegrać ten kontrakt (ale na drugim stole się udało).
+
+Drugi stół: 3BA E -2, wist \HT (EW -100)
+
 WYNIK: +11}
+[VisitTeam "CKiS Skawina"]
+[Auction "S"]
+Pass 1NT Pass 3NT
+AP
 [Play "N"]
 SJ
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT  2
+N  S  4
+N  H  4
+N  D  2
+N  C  3
+S NT  2
+S  S  4
+S  H  5
+S  D  2
+S  C  3
+E NT 11
+E  S  9
+E  H  8
+E  D 11
+E  C 10
+W NT 11
+W  S  9
+W  H  8
+W  D 11
+W  C 10
 
 [Event "RUNDA 11, SEGMENT 2, STÓŁ A9"]
 [Site "Not known"]
 [Date "2026.12.13"]
-[Round "11"]
-[Room "Closed"]
-[HomeTeam "Axiom Kraków"]
-[VisitTeam "CKiS Skawina"]
 [Board "16"]
 [West "Marek Jarosz"]
 [North "Halina Glinka"]
 [East "Bartosz Bańkowski"]
 [South "Tomasz Glinka"]
-[OtherNorth "Mateusz Janik"]
-[OtherSouth "Ignacy Kotewicz"]
-[OtherWest "Izabella Żurkowska"]
-[OtherEast "Aleksandra Radło"]
 [Dealer "W"]
 [Vulnerable "EW"]
-[Deal "N:Q742.AT82.86.K94 J985.KQ6543..J75 A3.J7.AQJ43.A832 KT6.9.KT9752.QT6"]
+[Deal "W:KT6.9.KT9752.QT6 Q742.AT82.86.K94 J985.KQ6543..J75 A3.J7.AQJ43.A832"]
 [Scoring "Teams"]
 [Declarer "S"]
 [Contract "3D"]
 [Result "8"]
 [Ability "N:98789 E:45654 S:87788 W:45654"]
+[BCFlags "1f"]
+[DoubleDummyTricks "98789877884565445654"]
+[HomeTeam "Axiom Kraków"]
 [Minimax "3NN400"]
+[OptimumScore "NS 400"]
+[OtherEast "Aleksandra Radło"]
+[OtherNorth "Mateusz Janik"]
+[OtherSouth "Ignacy Kotewicz"]
+[OtherWest "Izabella Żurkowska"]
+[ParContract "N 3N="]
+[Room "Closed"]
+[Round "11"]
 [Score "NS -50"]
-{Drugi stół: 3BA S -1, wist \H9 (NS -50)
+{[MJ] Przeciwnik nie dopytuje się dokładnie o znaczenie pasa i licytuje swój
+kolor naturalnie. Po zabiciu pierwszej lewy asem w stole gra karo i dowiaduje
+się o podziale koloru. Teraz gra małego pika i daję się kupić nie wstawiając
+\SK. Teraz już da się wygrać przebijając pika w ręce i zgrywając boczne kolory,
+bo ostatecznie będę dwa razy wpuszczony, ale taka rozgrywka nie ma miejsca,
+więc kończy się -1.
+
+Drugi stół: 3BA S -1, wist \H9 (NS -50)\n
 WYNIK: +0}
+[VisitTeam "CKiS Skawina"]
+[Auction "W"]
+Pass Pass 2D X
+Pass =1= 2H Pass 3D
+AP
+[Note "1: mogę grać w kara"]
 [Play "W"]
 H9
+[OptimumResultTable "Declarer;Denomination\2R;Result\1R"]
+N NT 9
+N  S 8
+N  H 7
+N  D 8
+N  C 9
+S NT 8
+S  S 7
+S  H 7
+S  D 8
+S  C 8
+E NT 4
+E  S 5
+E  H 6
+E  D 5
+E  C 4
+W NT 4
+W  S 5
+W  H 6
+W  D 5
+W  C 4
 
 [Event "RUNDA 11, SEGMENT 2, STÓŁ A9"]
 [Site "Not known"]
 [Date "2026.12.13"]
-[Round "11"]
-[Room "Closed"]
-[HomeTeam "Axiom Kraków"]
-[VisitTeam "CKiS Skawina"]
 [Board "17"]
 [West "Marek Jarosz"]
 [North "Halina Glinka"]
 [East "Bartosz Bańkowski"]
 [South "Tomasz Glinka"]
-[OtherNorth "Mateusz Janik"]
-[OtherSouth "Ignacy Kotewicz"]
-[OtherWest "Izabella Żurkowska"]
-[OtherEast "Aleksandra Radło"]
 [Dealer "N"]
 [Vulnerable "None"]
 [Deal "N:6542.95.AJ.Q9732 AJ873.QJT.K3.A85 K9.8632.987652.4 QT.AK74.QT4.KJT6"]
@@ -1147,122 +2313,251 @@ H9
 [Contract "3NT"]
 [Result "9"]
 [Ability "N:22253 E:BBB8A S:22253 W:BBB8A"]
+[BCFlags "1f"]
+[DoubleDummyTricks "2225322253bbb8abbb8a"]
+[HomeTeam "Axiom Kraków"]
 [Minimax "3NW-460"]
+[OptimumScore "EW 460"]
+[OtherEast "Aleksandra Radło"]
+[OtherNorth "Mateusz Janik"]
+[OtherSouth "Ignacy Kotewicz"]
+[OtherWest "Izabella Żurkowska"]
+[ParContract "EW 3N+2"]
+[Room "Closed"]
+[Round "11"]
 [Score "EW 400"]
-{Drugi stół: 6BA E -1, wist \D8 (EW -50)
+{[MJ] Bartek niepotrzebnie wstawia \D10 w pierwszej lewie, więc teraz musi grać
+bezpieczenie przez trefle, żeby wziąc 9 lew.
+
+Drugi stół: 6BA E -1, wist \D8 (EW -50)\n
 WYNIK: +10}
+[VisitTeam "CKiS Skawina"]
+[Auction "N"]
+Pass 1NT Pass 2C
+Pass 2S Pass 3NT
+AP
 [Play "S"]
 D6
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT  2
+N  S  2
+N  H  2
+N  D  5
+N  C  3
+S NT  2
+S  S  2
+S  H  2
+S  D  5
+S  C  3
+E NT 11
+E  S 11
+E  H 11
+E  D  8
+E  C 10
+W NT 11
+W  S 11
+W  H 11
+W  D  8
+W  C 10
 
 [Event "RUNDA 11, SEGMENT 2, STÓŁ A9"]
 [Site "Not known"]
 [Date "2026.12.13"]
-[Round "11"]
-[Room "Closed"]
-[HomeTeam "Axiom Kraków"]
-[VisitTeam "CKiS Skawina"]
 [Board "18"]
 [West "Marek Jarosz"]
 [North "Halina Glinka"]
 [East "Bartosz Bańkowski"]
 [South "Tomasz Glinka"]
-[OtherNorth "Mateusz Janik"]
-[OtherSouth "Ignacy Kotewicz"]
-[OtherWest "Izabella Żurkowska"]
-[OtherEast "Aleksandra Radło"]
 [Dealer "E"]
 [Vulnerable "NS"]
-[Deal "N:AJ654.QT3.KJ.K64 Q83.J75.T92.JT93 T2.A862.Q4.AQ752 K97.K94.A87653.8"]
+[Deal "E:Q83.J75.T92.JT93 T2.A862.Q4.AQ752 K97.K94.A87653.8 AJ654.QT3.KJ.K64"]
 [Scoring "Teams"]
 [Declarer "N"]
 [Contract "4S"]
 [Result "8"]
 [Ability "N:79969 E:54374 S:79969 W:54374"]
+[BCFlags "1f"]
+[DoubleDummyTricks "79969799695437454374"]
+[HomeTeam "Axiom Kraków"]
 [Minimax "2HS140"]
+[OptimumScore "NS 140"]
+[OtherEast "Aleksandra Radło"]
+[OtherNorth "Mateusz Janik"]
+[OtherSouth "Ignacy Kotewicz"]
+[OtherWest "Izabella Żurkowska"]
+[ParContract "NS 2H+1; NS 2S+1"]
+[Room "Closed"]
+[Round "11"]
 [Score "NS -200"]
-{Drugi stół: 3BA S =, wist \D5 (NS 600)
+{[MJ] Nie puszczamy lewy pikowej, a przeciwniczka w trakcie rozgrywki gra \HD
+na impas, a po odwrocie kierowym wstawia \H10, więc ostatecznie przegrywa -2.
+
+Drugi stół: 3BA S =, wist \D5 (NS 600)\n
 WYNIK: +13}
+[VisitTeam "CKiS Skawina"]
+[Auction "E"]
+Pass 2C Pass 2D
+Pass 2H Pass 2S
+Pass 3C Pass 3H
+Pass 4S AP
 [Play "E"]
 D9
+[OptimumResultTable "Declarer;Denomination\2R;Result\1R"]
+N NT 7
+N  S 9
+N  H 9
+N  D 6
+N  C 9
+S NT 7
+S  S 9
+S  H 9
+S  D 6
+S  C 9
+E NT 5
+E  S 4
+E  H 3
+E  D 7
+E  C 4
+W NT 5
+W  S 4
+W  H 3
+W  D 7
+W  C 4
 
 [Event "RUNDA 11, SEGMENT 2, STÓŁ A9"]
 [Site "Not known"]
 [Date "2026.12.13"]
-[Round "11"]
-[Room "Closed"]
-[HomeTeam "Axiom Kraków"]
-[VisitTeam "CKiS Skawina"]
 [Board "19"]
 [West "Marek Jarosz"]
 [North "Halina Glinka"]
 [East "Bartosz Bańkowski"]
 [South "Tomasz Glinka"]
-[OtherNorth "Mateusz Janik"]
-[OtherSouth "Ignacy Kotewicz"]
-[OtherWest "Izabella Żurkowska"]
-[OtherEast "Aleksandra Radło"]
 [Dealer "S"]
 [Vulnerable "EW"]
-[Deal "N:AJT7.KJ7.Q4.Q865 K5432.AQ62.82.K9 6.T943.AKT97.A32 Q98.85.J653.JT74"]
+[Deal "S:6.T943.AKT97.A32 Q98.85.J653.JT74 AJT7.KJ7.Q4.Q865 K5432.AQ62.82.K9"]
 [Scoring "Teams"]
 [Declarer "S"]
 [Contract "3NT"]
 [Result "6"]
 [Ability "N:97999 E:46434 S:96999 W:46444"]
+[BCFlags "1f"]
+[DoubleDummyTricks "97999969994643446444"]
+[HomeTeam "Axiom Kraków"]
 [Minimax "3NS400"]
+[OptimumScore "NS 400"]
+[OtherEast "Aleksandra Radło"]
+[OtherNorth "Mateusz Janik"]
+[OtherSouth "Ignacy Kotewicz"]
+[OtherWest "Izabella Żurkowska"]
+[ParContract "NS 3N="]
+[Room "Closed"]
+[Round "11"]
 [Score "NS -150"]
-{Drugi stół: 3BA N =, wist \H2 (NS 400)
+{[MJ] po wiście w małego trefla przeciwnik bierze \CA w ręce i gra trzy razy
+kara, po czym przerzuca się na zagranie w kiery do \HD. Bartek bardzo chce
+wypuścić kontrakt grając teraz \HA, ale przeciwnik nie odblokowuje się w stole,
+więc zostaje tam wpuszczony i gra \S10, więc biorę, ściągam \DW i gram w pika,
+więc Bartek na końcu bierze resztę lew.
+
+Drugi stół: 3BA N =, wist \H2 (NS 400)\n
 WYNIK: +11}
+[VisitTeam "CKiS Skawina"]
+[Auction "S"]
+1D Pass 1S Pass
+1NT Pass 3NT AP
 [Play "W"]
 C4
+[OptimumResultTable "Declarer;Denomination\2R;Result\1R"]
+N NT 9
+N  S 7
+N  H 9
+N  D 9
+N  C 9
+S NT 9
+S  S 6
+S  H 9
+S  D 9
+S  C 9
+E NT 4
+E  S 6
+E  H 4
+E  D 3
+E  C 4
+W NT 4
+W  S 6
+W  H 4
+W  D 4
+W  C 4
 
 [Event "RUNDA 11, SEGMENT 2, STÓŁ A9"]
 [Site "Not known"]
 [Date "2026.12.13"]
-[Round "11"]
-[Room "Closed"]
-[HomeTeam "Axiom Kraków"]
-[VisitTeam "CKiS Skawina"]
 [Board "20"]
 [West "Marek Jarosz"]
 [North "Halina Glinka"]
 [East "Bartosz Bańkowski"]
 [South "Tomasz Glinka"]
-[OtherNorth "Mateusz Janik"]
-[OtherSouth "Ignacy Kotewicz"]
-[OtherWest "Izabella Żurkowska"]
-[OtherEast "Aleksandra Radło"]
 [Dealer "W"]
 [Vulnerable "All"]
-[Deal "N:6.AKQ7653.J32.J9 QJ984.8.A98765.8 72.J.KT4.AQT7632 AKT53.T942.Q.K54"]
+[Deal "W:AKT53.T942.Q.K54 6.AKQ7653.J32.J9 QJ984.8.A98765.8 72.J.KT4.AQT7632"]
 [Scoring "Teams"]
 [Declarer "W"]
 [Contract "4S"]
 [Result "12"]
 [Ability "N:61859 E:7B483 S:61859 W:7B483"]
+[BCFlags "1f"]
+[DoubleDummyTricks "61859618597b4837b483"]
+[HomeTeam "Axiom Kraków"]
 [Minimax "5SW-650"]
+[OptimumScore "EW 650"]
+[OtherEast "Aleksandra Radło"]
+[OtherNorth "Mateusz Janik"]
+[OtherSouth "Ignacy Kotewicz"]
+[OtherWest "Izabella Żurkowska"]
+[ParContract "EW 5S="]
+[Room "Closed"]
+[Round "11"]
 [Score "EW 680"]
-{Drugi stół: 4\S W +1, wist \HA (EW 650)
+{[MJ] Po pierwszym wiście przeciwniczka kontynuuje kiery, więc biorę resztę
+lew.
+
+Drugi stół: 4\S W +1, wist \HA (EW 650)\n
 WYNIK: +1}
+[VisitTeam "CKiS Skawina"]
+[Auction "W"]
+1S 2H 4S AP
 [Play "N"]
 HA
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT  6
+N  S  1
+N  H  8
+N  D  5
+N  C  9
+S NT  6
+S  S  1
+S  H  8
+S  D  5
+S  C  9
+E NT  7
+E  S 11
+E  H  4
+E  D  8
+E  C  3
+W NT  7
+W  S 11
+W  H  4
+W  D  8
+W  C  3
 
 [Event "RUNDA 12, SEGMENT 1, STÓŁ A6"]
 [Site "Not known"]
 [Date "2026.12.13"]
-[Round "12"]
-[Room "Open"]
-[HomeTeam "Fourta Kraków"]
-[VisitTeam "CKiS Skawina"]
 [Board "1"]
 [West "Bartosz Bańkowski"]
 [North "Łukasz Lichota"]
 [East "Marek Jarosz"]
 [South "Jerzy Szałas"]
-[OtherNorth "Ignacy Kotewicz"]
-[OtherSouth "Mateusz Janik"]
-[OtherWest "Wiesław Dymek"]
-[OtherEast "Michał Omielski"]
 [Dealer "N"]
 [Vulnerable "None"]
 [Deal "N:653.Q83.94.A7543 A842.KT64.KT8.Q8 QJT97.72.A62.J92 K.AJ95.QJ753.KT6"]
@@ -1271,122 +2566,256 @@ HA
 [Contract "4H"]
 [Result "10"]
 [Ability "N:25225 E:A8BB8 S:25225 W:A8BB8"]
+[BCFlags "1f"]
+[DoubleDummyTricks "2522525225a8bb8a8bb8"]
+[HomeTeam "Fourta Kraków"]
 [Minimax "4HW-450"]
+[OptimumScore "EW 450"]
+[OtherEast "Michał Omielski"]
+[OtherNorth "Ignacy Kotewicz"]
+[OtherSouth "Mateusz Janik"]
+[OtherWest "Wiesław Dymek"]
+[ParContract "EW 4H+1"]
+[Room "Open"]
+[Round "12"]
 [Score "EW 420"]
-{Drugi stół: 4\H E =, wist \D6 (EW 420)
+{[MJ] Po pierwszym wiście przeciwnik od razu bije asem i odwraca w pika, więc
+Bartek spokojnie gra kiery z góry i wygrywa kontrakt.
+
+Drugi stół: 4\H E =, wist \D6 (EW 420)\n
 WYNIK: +0}
+[VisitTeam "CKiS Skawina"]
+[Auction "N"]
+Pass 1C Pass 1H
+Pass 2H Pass 4H
+AP
 [Play "N"]
 D4
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT  2
+N  S  5
+N  H  2
+N  D  2
+N  C  5
+S NT  2
+S  S  5
+S  H  2
+S  D  2
+S  C  5
+E NT 10
+E  S  8
+E  H 11
+E  D 11
+E  C  8
+W NT 10
+W  S  8
+W  H 11
+W  D 11
+W  C  8
 
 [Event "RUNDA 12, SEGMENT 1, STÓŁ A6"]
 [Site "Not known"]
 [Date "2026.12.13"]
-[Round "12"]
-[Room "Open"]
-[HomeTeam "Fourta Kraków"]
-[VisitTeam "CKiS Skawina"]
 [Board "2"]
 [West "Bartosz Bańkowski"]
 [North "Łukasz Lichota"]
 [East "Marek Jarosz"]
 [South "Jerzy Szałas"]
-[OtherNorth "Ignacy Kotewicz"]
-[OtherSouth "Mateusz Janik"]
-[OtherWest "Wiesław Dymek"]
-[OtherEast "Michał Omielski"]
 [Dealer "E"]
 [Vulnerable "NS"]
-[Deal "N:AQ63.Q863.75.T82 K942.A972.943.64 5.T5.AKQJ2.AKQJ3 JT87.KJ4.T86.975"]
+[Deal "E:K942.A972.943.64 5.T5.AKQJ2.AKQJ3 JT87.KJ4.T86.975 AQ63.Q863.75.T82"]
 [Scoring "Teams"]
 [Declarer "N"]
 [Contract "4H"]
 [Result "9"]
 [Ability "N:A79BB E:26422 S:978BB W:26422"]
+[BCFlags "1f"]
+[DoubleDummyTricks "a79bb978bb2642226422"]
+[HomeTeam "Fourta Kraków"]
 [Minimax "3NN630"]
+[OptimumScore "NS 630"]
+[OtherEast "Michał Omielski"]
+[OtherNorth "Ignacy Kotewicz"]
+[OtherSouth "Mateusz Janik"]
+[OtherWest "Wiesław Dymek"]
+[ParContract "N 3N+1"]
+[Room "Open"]
+[Round "12"]
 [Score "NS -100"]
-{Drugi stół: 5\C S =, wist \C7 (NS 600)
+{[MJ] Wygląda na to, że jeden przeciwnik grał odwrotką, a drugi nie do końca.
+
+Drugi stół: 5\C S =, wist \C7 (NS 600)\n
 WYNIK: +12}
+[VisitTeam "CKiS Skawina"]
+[Auction "E"]
+Pass 1C Pass 1H
+Pass 2D Pass 2H
+Pass 4H AP
 [Play "E"]
 C4
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT 10
+N  S  7
+N  H  9
+N  D 11
+N  C 11
+S NT  9
+S  S  7
+S  H  8
+S  D 11
+S  C 11
+E NT  2
+E  S  6
+E  H  4
+E  D  2
+E  C  2
+W NT  2
+W  S  6
+W  H  4
+W  D  2
+W  C  2
 
 [Event "RUNDA 12, SEGMENT 1, STÓŁ A6"]
 [Site "Not known"]
 [Date "2026.12.13"]
-[Round "12"]
-[Room "Open"]
-[HomeTeam "Fourta Kraków"]
-[VisitTeam "CKiS Skawina"]
 [Board "3"]
 [West "Bartosz Bańkowski"]
 [North "Łukasz Lichota"]
 [East "Marek Jarosz"]
 [South "Jerzy Szałas"]
-[OtherNorth "Ignacy Kotewicz"]
-[OtherSouth "Mateusz Janik"]
-[OtherWest "Wiesław Dymek"]
-[OtherEast "Michał Omielski"]
 [Dealer "S"]
 [Vulnerable "EW"]
-[Deal "N:KT3.2.AKT43.A764 95.9.QJ9865.T982 AQ72.AK854.2.Q53 J864.QJT763.7.KJ"]
+[Deal "S:AQ72.AK854.2.Q53 J864.QJT763.7.KJ KT3.2.AKT43.A764 95.9.QJ9865.T982"]
 [Scoring "Teams"]
 [Declarer "N"]
 [Contract "3NT"]
 [Result "9"]
 [Ability "N:AA98A E:33443 S:AA98A W:33443"]
+[BCFlags "1f"]
+[DoubleDummyTricks "aa98aaa98a3344333443"]
+[HomeTeam "Fourta Kraków"]
 [Minimax "3NS430"]
+[OptimumScore "NS 430"]
+[OtherEast "Michał Omielski"]
+[OtherNorth "Ignacy Kotewicz"]
+[OtherSouth "Mateusz Janik"]
+[OtherWest "Wiesław Dymek"]
+[ParContract "NS 3N+1"]
+[Room "Open"]
+[Round "12"]
 [Score "NS 400"]
-{Drugi stół: 3BA N =, wist \DQ (NS 400)
+{[MJ] Przeciwnik w drugiej lewie gra \S do 10 w ręce gwarantując sobie 9 lew.
+
+Drugi stół: 3BA N =, wist \DQ (NS 400)\n
 WYNIK: +0}
+[VisitTeam "CKiS Skawina"]
+[Auction "S"]
+1H Pass 2D Pass
+2S Pass 3NT AP
 [Play "E"]
 H9
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT 10
+N  S 10
+N  H  9
+N  D  8
+N  C 10
+S NT 10
+S  S 10
+S  H  9
+S  D  8
+S  C 10
+E NT  3
+E  S  3
+E  H  4
+E  D  4
+E  C  3
+W NT  3
+W  S  3
+W  H  4
+W  D  4
+W  C  3
 
 [Event "RUNDA 12, SEGMENT 1, STÓŁ A6"]
 [Site "Not known"]
 [Date "2026.12.13"]
-[Round "12"]
-[Room "Open"]
-[HomeTeam "Fourta Kraków"]
-[VisitTeam "CKiS Skawina"]
 [Board "4"]
 [West "Bartosz Bańkowski"]
 [North "Łukasz Lichota"]
 [East "Marek Jarosz"]
 [South "Jerzy Szałas"]
-[OtherNorth "Ignacy Kotewicz"]
-[OtherSouth "Mateusz Janik"]
-[OtherWest "Wiesław Dymek"]
-[OtherEast "Michał Omielski"]
 [Dealer "W"]
 [Vulnerable "All"]
-[Deal "N:AT7.J75.Q.Q98542 962.AQ86.AK62.A6 KQJ8543.932.J9.J .KT4.T87543.KT73"]
+[Deal "W:.KT4.T87543.KT73 AT7.J75.Q.Q98542 962.AQ86.AK62.A6 KQJ8543.932.J9.J"]
 [Scoring "Teams"]
 [Declarer "W"]
 [Contract "6D"]
 [Result "13"]
 [Ability "N:18004 E:65DD9 S:18004 W:65DD9"]
+[BCFlags "1f"]
+[DoubleDummyTricks "180041800465dd965dd9"]
+[HomeTeam "Fourta Kraków"]
 [Minimax "7SXS-1400"]
+[OptimumScore "NS -1400"]
+[OtherEast "Michał Omielski"]
+[OtherNorth "Ignacy Kotewicz"]
+[OtherSouth "Mateusz Janik"]
+[OtherWest "Wiesław Dymek"]
+[ParContract "NS 7SX-5"]
+[Room "Open"]
+[Round "12"]
 [Score "EW 1390"]
-{Drugi stół: 4\SX S -2, wist \C3 (NS -500)
+{[MJ] Ręce są idealnie dopasowane i przeciwnicy nie przeszkadzali. Bartek nie
+dostrzegł szans na szlemika, więc nie sprzedał renonsu. Ja z kolei wykluczyłem
+renons, więc skończyło się na 6\D.\n
+Różne konsultacje wskazują, że jeżeli otwierający dwa razy licytuje do przodu
+do ręki po pasie i możemy sobie wyobrazić rękę z którą idzie szlem to renons
+powinien być sprzedany. Z drugiej strony, z ręką E można jeszcze rozważyć 5\H
+(może jednak masz renons i kartę z którą możemy zagrać coś więcej).\n
+Chociaż w trzeciej lidze na żadnym inny stole szlemik nie został zagrany (ale
+podejrzewam że często interweniowano pikami, więc dużo trudniej).
+
+Drugi stół: 4\SX S -2, wist \C3 (NS -500)\n
 WYNIK: +13}
+[VisitTeam "CKiS Skawina"]
+[Auction "W"]
+Pass Pass 1NT Pass
+2NT =1= Pass 3C Pass
+3S Pass 4C Pass
+5D Pass 6D AP
+[Note "1: transfer na kara"]
 [Play "N"]
 SA
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT  1
+N  S  8
+N  H  0
+N  D  0
+N  C  4
+S NT  1
+S  S  8
+S  H  0
+S  D  0
+S  C  4
+E NT  6
+E  S  5
+E  H 13
+E  D 13
+E  C  9
+W NT  6
+W  S  5
+W  H 13
+W  D 13
+W  C  9
 
 [Event "RUNDA 12, SEGMENT 1, STÓŁ A6"]
 [Site "Not known"]
 [Date "2026.12.13"]
-[Round "12"]
-[Room "Open"]
-[HomeTeam "Fourta Kraków"]
-[VisitTeam "CKiS Skawina"]
 [Board "5"]
 [West "Bartosz Bańkowski"]
 [North "Łukasz Lichota"]
 [East "Marek Jarosz"]
 [South "Jerzy Szałas"]
-[OtherNorth "Ignacy Kotewicz"]
-[OtherSouth "Mateusz Janik"]
-[OtherWest "Wiesław Dymek"]
-[OtherEast "Michał Omielski"]
 [Dealer "N"]
 [Vulnerable "NS"]
 [Deal "N:KT72.AT3.AQ8.AQJ Q8.97642.95.KT98 AJ65.K5.KT6432.7 943.QJ8.J7.65432"]
@@ -1395,122 +2824,250 @@ SA
 [Contract "4S"]
 [Result "13"]
 [Ability "N:DD9D8 E:00304 S:DDAD8 W:00304"]
+[BCFlags "1f"]
+[DoubleDummyTricks "dd9d8ddad80030400304"]
+[HomeTeam "Fourta Kraków"]
 [Minimax "7NS2220"]
+[OptimumScore "NS 2220"]
+[OtherEast "Michał Omielski"]
+[OtherNorth "Ignacy Kotewicz"]
+[OtherSouth "Mateusz Janik"]
+[OtherWest "Wiesław Dymek"]
+[ParContract "NS 7N="]
+[Room "Open"]
+[Round "12"]
 [Score "NS 710"]
-{Drugi stół: 6\S N =, wist \H7 (NS 1430)
+{[MJ] W tym rozdaniu obu przeciwników już grało odwrotką, ale bez ustalonych
+odpowiedzi. Rozgrywka rozpoczyna się od \SK, więc zostają wzięte wszystkie
+lewy.
+
+Drugi stół: 6\S N =, wist \H7 (NS 1430)\n
 WYNIK: +12}
+[VisitTeam "CKiS Skawina"]
+[Auction "N"]
+1C Pass 1S Pass
+2D Pass 3D Pass
+4S AP
 [Play "W"]
 HQ
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT 13
+N  S 13
+N  H  9
+N  D 13
+N  C  8
+S NT 13
+S  S 13
+S  H 10
+S  D 13
+S  C  8
+E NT  0
+E  S  0
+E  H  3
+E  D  0
+E  C  4
+W NT  0
+W  S  0
+W  H  3
+W  D  0
+W  C  4
 
 [Event "RUNDA 12, SEGMENT 1, STÓŁ A6"]
 [Site "Not known"]
 [Date "2026.12.13"]
-[Round "12"]
-[Room "Open"]
-[HomeTeam "Fourta Kraków"]
-[VisitTeam "CKiS Skawina"]
 [Board "6"]
 [West "Bartosz Bańkowski"]
 [North "Łukasz Lichota"]
 [East "Marek Jarosz"]
 [South "Jerzy Szałas"]
-[OtherNorth "Ignacy Kotewicz"]
-[OtherSouth "Mateusz Janik"]
-[OtherWest "Wiesław Dymek"]
-[OtherEast "Michał Omielski"]
 [Dealer "E"]
 [Vulnerable "EW"]
-[Deal "N:KT94.QT62.Q6.K98 873.K74.K98532.J AQ65.J83.T74.732 J2.A95.AJ.AQT654"]
+[Deal "E:873.K74.K98532.J AQ65.J83.T74.732 J2.A95.AJ.AQT654 KT94.QT62.Q6.K98"]
 [Scoring "Teams"]
 [Declarer "E"]
 [Contract "3D"]
 [Result "9"]
 [Ability "N:55523 E:867A9 S:55523 W:867A9"]
+[BCFlags "1f"]
+[DoubleDummyTricks "5552355523867a9867a9"]
+[HomeTeam "Fourta Kraków"]
 [Minimax "1DW-130"]
+[OptimumScore "EW 130"]
+[OtherEast "Michał Omielski"]
+[OtherNorth "Ignacy Kotewicz"]
+[OtherSouth "Mateusz Janik"]
+[OtherWest "Wiesław Dymek"]
+[ParContract "EW 1D+3"]
+[Room "Open"]
+[Round "12"]
 [Score "EW 110"]
-{Drugi stół: 2\D E +1, wist \H8 (EW 110)
+{[MJ] Po wiście kierowym gram \CW wkoło. Przeciwnicy grają 3 piki, ale przy
+podziale kar 3-2 nie ma problemu z realizacją kontraktu.
+
+Drugi stół: 2\D E +1, wist \H8 (EW 110)\n
 WYNIK: +0}
+[VisitTeam "CKiS Skawina"]
+[Auction "E"]
+Pass Pass 1NT Pass
+2NT =1= Pass 3C Pass
+3D AP
+[Note "1: transfer na kara"]
 [Play "S"]
 H8
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT  5
+N  S  5
+N  H  5
+N  D  2
+N  C  3
+S NT  5
+S  S  5
+S  H  5
+S  D  2
+S  C  3
+E NT  8
+E  S  6
+E  H  7
+E  D 10
+E  C  9
+W NT  8
+W  S  6
+W  H  7
+W  D 10
+W  C  9
 
 [Event "RUNDA 12, SEGMENT 1, STÓŁ A6"]
 [Site "Not known"]
 [Date "2026.12.13"]
-[Round "12"]
-[Room "Open"]
-[HomeTeam "Fourta Kraków"]
-[VisitTeam "CKiS Skawina"]
 [Board "7"]
 [West "Bartosz Bańkowski"]
 [North "Łukasz Lichota"]
 [East "Marek Jarosz"]
 [South "Jerzy Szałas"]
-[OtherNorth "Ignacy Kotewicz"]
-[OtherSouth "Mateusz Janik"]
-[OtherWest "Wiesław Dymek"]
-[OtherEast "Michał Omielski"]
 [Dealer "S"]
 [Vulnerable "All"]
-[Deal "N:5.KQ92.K872.9862 T832.T6.AJ4.KQT3 A76.A8753.Q.A754 KQJ94.J4.T9653.J"]
+[Deal "S:A76.A8753.Q.A754 KQJ94.J4.T9653.J 5.KQ92.K872.9862 T832.T6.AJ4.KQT3"]
 [Scoring "Teams"]
 [Declarer "E"]
 [Contract "4S"]
 [Result "8"]
 [Ability "N:85979 E:57364 S:85979 W:57364"]
+[BCFlags "1f"]
+[DoubleDummyTricks "85979859795736457364"]
+[HomeTeam "Fourta Kraków"]
 [Minimax "2HS140"]
+[OptimumScore "NS 140"]
+[OtherEast "Michał Omielski"]
+[OtherNorth "Ignacy Kotewicz"]
+[OtherSouth "Mateusz Janik"]
+[OtherWest "Wiesław Dymek"]
+[ParContract "NS 2H+1"]
+[Room "Open"]
+[Round "12"]
 [Score "EW -200"]
-{Drugi stół: 4\H S =, wist \SK (NS 620)
+{[MJ] Przeciwnicy nie montują przebitki karowej, więc przegrywam tylko -2.
+
+Drugi stół: 4\H S =, wist \SK (NS 620)\n
 WYNIK: +9}
+[VisitTeam "CKiS Skawina"]
+[Auction "S"]
+1H 2H 3H 4S
+AP
 [Play "S"]
 DQ
+[OptimumResultTable "Declarer;Denomination\2R;Result\1R"]
+N NT 8
+N  S 5
+N  H 9
+N  D 7
+N  C 9
+S NT 8
+S  S 5
+S  H 9
+S  D 7
+S  C 9
+E NT 5
+E  S 7
+E  H 3
+E  D 6
+E  C 4
+W NT 5
+W  S 7
+W  H 3
+W  D 6
+W  C 4
 
 [Event "RUNDA 12, SEGMENT 1, STÓŁ A6"]
 [Site "Not known"]
 [Date "2026.12.13"]
-[Round "12"]
-[Room "Open"]
-[HomeTeam "Fourta Kraków"]
-[VisitTeam "CKiS Skawina"]
 [Board "8"]
 [West "Bartosz Bańkowski"]
 [North "Łukasz Lichota"]
 [East "Marek Jarosz"]
 [South "Jerzy Szałas"]
-[OtherNorth "Ignacy Kotewicz"]
-[OtherSouth "Mateusz Janik"]
-[OtherWest "Wiesław Dymek"]
-[OtherEast "Michał Omielski"]
 [Dealer "W"]
 [Vulnerable "None"]
-[Deal "N:Q76.A9.Q654.AKQJ K3.KT74.T972.T75 A982.QJ532.83.82 JT54.86.AKJ.9643"]
+[Deal "W:JT54.86.AKJ.9643 Q76.A9.Q654.AKQJ K3.KT74.T972.T75 A982.QJ532.83.82"]
 [Scoring "Teams"]
 [Declarer "S"]
 [Contract "4H"]
 [Result "8"]
 [Ability "N:99979 E:43454 S:99979 W:43464"]
+[BCFlags "1f"]
+[DoubleDummyTricks "99979999794345443464"]
+[HomeTeam "Fourta Kraków"]
 [Minimax "3NS400"]
+[OptimumScore "NS 400"]
+[OtherEast "Michał Omielski"]
+[OtherNorth "Ignacy Kotewicz"]
+[OtherSouth "Mateusz Janik"]
+[OtherWest "Wiesław Dymek"]
+[ParContract "NS 3N="]
+[Room "Open"]
+[Round "12"]
 [Score "NS -100"]
-{Drugi stół: 3BA N =, wist \DT (NS 400)
+{[MJ] W drugiej lewie Bartek gra \SW pokrytego damą, królem i asem, po czym
+przeciwnik gra \HD na impas i przegrywa -2.
+
+Drugi stół: 3BA N =, wist \DT (NS 400)\n
 WYNIK: +11}
+[VisitTeam "CKiS Skawina"]
+[Auction "W"]
+Pass 1C Pass 1H
+Pass 2NT Pass 3H
+Pass 4H AP
 [Play "W"]
 DK
+[OptimumResultTable "Declarer;Denomination\2R;Result\1R"]
+N NT 9
+N  S 9
+N  H 9
+N  D 7
+N  C 9
+S NT 9
+S  S 9
+S  H 9
+S  D 7
+S  C 9
+E NT 4
+E  S 3
+E  H 4
+E  D 5
+E  C 4
+W NT 4
+W  S 3
+W  H 4
+W  D 6
+W  C 4
 
 [Event "RUNDA 12, SEGMENT 1, STÓŁ A6"]
 [Site "Not known"]
 [Date "2026.12.13"]
-[Round "12"]
-[Room "Open"]
-[HomeTeam "Fourta Kraków"]
-[VisitTeam "CKiS Skawina"]
 [Board "9"]
 [West "Bartosz Bańkowski"]
 [North "Łukasz Lichota"]
 [East "Marek Jarosz"]
 [South "Jerzy Szałas"]
-[OtherNorth "Ignacy Kotewicz"]
-[OtherSouth "Mateusz Janik"]
-[OtherWest "Wiesław Dymek"]
-[OtherEast "Michał Omielski"]
 [Dealer "N"]
 [Vulnerable "EW"]
 [Deal "N:KJT8652.8.53.T92 A43.T9642.82.QJ8 9.K753.KQT96.K75 Q7.AQJ.AJ74.A643"]
@@ -1519,122 +3076,254 @@ DK
 [Contract "4H"]
 [Result "9"]
 [Ability "N:37354 E:96A89 S:37354 W:96A89"]
+[BCFlags "1f"]
+[DoubleDummyTricks "373543735496a8996a89"]
+[HomeTeam "Fourta Kraków"]
 [Minimax "4SXS-500"]
+[OptimumScore "NS -500"]
+[OtherEast "Michał Omielski"]
+[OtherNorth "Ignacy Kotewicz"]
+[OtherSouth "Mateusz Janik"]
+[OtherWest "Wiesław Dymek"]
+[ParContract "NS 4SX-3"]
+[Room "Open"]
+[Round "12"]
 [Score "EW -100"]
-{Drugi stół: 5\H E -2, wist \S9 (EW -200)
+{[MJ] W tym rozdaniu wymyśliłem, że do wygrania kontraktu S musi mieć wszystkie
+trzy króle. Rozważania singlowych u N były już dla mnie zbyt skomplikowane.
+Skład N 7222 i w końcówce przymus na kolorach młodszych, ale nie pomyślałem że
+brakuje redukcji jednej lewy. \n
+Nie wymyśliłem, że wygram również przy 7213 oraz przy takim układzie jak przy
+stole (czyli po impasie kier zagranie w trefla do damy, i w którymś momencie S
+będzie mi musiał oddać lewę na \DW.
+
+Drugi stół: 5\H E -2, wist \S9 (EW -200)\n
 WYNIK: +3}
+[VisitTeam "CKiS Skawina"]
+[Auction "N"]
+3S Pass Pass X
+Pass 4H AP
 [Play "S"]
 S9
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT  3
+N  S  7
+N  H  3
+N  D  5
+N  C  4
+S NT  3
+S  S  7
+S  H  3
+S  D  5
+S  C  4
+E NT  9
+E  S  6
+E  H 10
+E  D  8
+E  C  9
+W NT  9
+W  S  6
+W  H 10
+W  D  8
+W  C  9
 
 [Event "RUNDA 12, SEGMENT 1, STÓŁ A6"]
 [Site "Not known"]
 [Date "2026.12.13"]
-[Round "12"]
-[Room "Open"]
-[HomeTeam "Fourta Kraków"]
-[VisitTeam "CKiS Skawina"]
 [Board "10"]
 [West "Bartosz Bańkowski"]
 [North "Łukasz Lichota"]
 [East "Marek Jarosz"]
 [South "Jerzy Szałas"]
-[OtherNorth "Ignacy Kotewicz"]
-[OtherSouth "Mateusz Janik"]
-[OtherWest "Wiesław Dymek"]
-[OtherEast "Michał Omielski"]
 [Dealer "E"]
 [Vulnerable "All"]
-[Deal "N:86.AK864.AT5.T42 AKQJ743.J3.3.Q75 T5.T7.KQ9762.AJ8 92.Q952.J84.K963"]
+[Deal "E:AKQJ743.J3.3.Q75 T5.T7.KQ9762.AJ8 92.Q952.J84.K963 86.AK864.AT5.T42"]
 [Scoring "Teams"]
 [Declarer "E"]
 [Contract "2S"]
 [Result "9"]
 [Ability "N:658A6 E:48436 S:658A6 W:48436"]
+[BCFlags "1f"]
+[DoubleDummyTricks "658a6658a64843648436"]
+[HomeTeam "Fourta Kraków"]
 [Minimax "3DS130"]
+[OptimumScore "NS 130"]
+[OtherEast "Michał Omielski"]
+[OtherNorth "Ignacy Kotewicz"]
+[OtherSouth "Mateusz Janik"]
+[OtherWest "Wiesław Dymek"]
+[ParContract "NS 3D+1"]
+[Room "Open"]
+[Round "12"]
 [Score "EW 140"]
-{Drugi stół: 4\D S =, wist \S2 (NS 130)
+{[MJ] Przeciwnicy grają trzy razy w kiera, więc wyrzucam przegrywające karo, a
+następnie dochodzę do stołu \S9 i biorę 9 lew.
+
+Drugi stół: 4\D S =, wist \S2 (NS 130)\n
 WYNIK: +7}
+[VisitTeam "CKiS Skawina"]
+[Auction "E"]
+1S Pass 1NT 2H
+2S AP
 [Play "S"]
 HT
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT  6
+N  S  5
+N  H  8
+N  D 10
+N  C  6
+S NT  6
+S  S  5
+S  H  8
+S  D 10
+S  C  6
+E NT  4
+E  S  8
+E  H  4
+E  D  3
+E  C  6
+W NT  4
+W  S  8
+W  H  4
+W  D  3
+W  C  6
 
 [Event "RUNDA 12, SEGMENT 2, STÓŁ A6"]
 [Site "Not known"]
 [Date "2026.12.13"]
-[Round "12"]
-[Room "Open"]
-[HomeTeam "Fourta Kraków"]
-[VisitTeam "CKiS Skawina"]
 [Board "11"]
 [West "Bartosz Bańkowski"]
 [North "Łukasz Lichota"]
 [East "Marek Jarosz"]
 [South "Jerzy Szałas"]
-[OtherNorth "Ignacy Kotewicz"]
-[OtherSouth "Mateusz Janik"]
-[OtherWest "Wiesław Dymek"]
-[OtherEast "Michał Omielski"]
 [Dealer "S"]
 [Vulnerable "None"]
-[Deal "N:Q43.862.AJ53.KQJ AK86.AJT7.T4.T43 JT2.KQ9.KQ62.865 975.543.987.A972"]
+[Deal "S:JT2.KQ9.KQ62.865 975.543.987.A972 Q43.862.AJ53.KQJ AK86.AJT7.T4.T43"]
 [Scoring "Teams"]
 [Declarer "S"]
 [Contract "2NT"]
 [Result "8"]
 [Ability "N:87797 E:56646 S:87797 W:56646"]
+[BCFlags "1f"]
+[DoubleDummyTricks "87797877975664656646"]
+[HomeTeam "Fourta Kraków"]
 [Minimax "1NS120"]
+[OptimumScore "NS 120"]
+[OtherEast "Michał Omielski"]
+[OtherNorth "Ignacy Kotewicz"]
+[OtherSouth "Mateusz Janik"]
+[OtherWest "Wiesław Dymek"]
+[ParContract "NS 1N+1"]
+[Room "Open"]
+[Round "12"]
 [Score "NS 120"]
-{Drugi stół: 3BA N -1, wist \S6 (NS -50)
+{[MJ] Nic nie można zrobić, aby przeciwnik nie wziął swoich 8 należnych lew.
+
+Drugi stół: 3BA N -1, wist \S6 (NS -50)\n
 WYNIK: -5}
+[VisitTeam "CKiS Skawina"]
+[Auction "S"]
+Pass Pass 1C X
+2NT AP
 [Play "W"]
 S7
+[OptimumResultTable "Declarer;Denomination\2R;Result\1R"]
+N NT 8
+N  S 7
+N  H 7
+N  D 9
+N  C 7
+S NT 8
+S  S 7
+S  H 7
+S  D 9
+S  C 7
+E NT 5
+E  S 6
+E  H 6
+E  D 4
+E  C 6
+W NT 5
+W  S 6
+W  H 6
+W  D 4
+W  C 6
 
 [Event "RUNDA 12, SEGMENT 2, STÓŁ A6"]
 [Site "Not known"]
 [Date "2026.12.13"]
-[Round "12"]
-[Room "Open"]
-[HomeTeam "Fourta Kraków"]
-[VisitTeam "CKiS Skawina"]
 [Board "12"]
 [West "Bartosz Bańkowski"]
 [North "Łukasz Lichota"]
 [East "Marek Jarosz"]
 [South "Jerzy Szałas"]
-[OtherNorth "Ignacy Kotewicz"]
-[OtherSouth "Mateusz Janik"]
-[OtherWest "Wiesław Dymek"]
-[OtherEast "Michał Omielski"]
 [Dealer "W"]
 [Vulnerable "NS"]
-[Deal "N:J9.642.K943.8652 A6.T95.T862.QJ94 KT43.AKQJ7.5.T73 Q8752.83.AQJ7.AK"]
+[Deal "W:Q8752.83.AQJ7.AK J9.642.K943.8652 A6.T95.T862.QJ94 KT43.AKQJ7.5.T73"]
 [Scoring "Teams"]
 [Declarer "W"]
 [Contract "3D"]
 [Result "9"]
 [Ability "N:64626 E:78697 S:64626 W:68697"]
+[BCFlags "1f"]
+[DoubleDummyTricks "64626646267869768697"]
+[HomeTeam "Fourta Kraków"]
 [Minimax "1DW-110"]
+[OptimumScore "EW 110"]
+[OtherEast "Michał Omielski"]
+[OtherNorth "Ignacy Kotewicz"]
+[OtherSouth "Mateusz Janik"]
+[OtherWest "Wiesław Dymek"]
+[ParContract "EW 1D+2; EW 1S+1"]
+[Room "Open"]
+[Round "12"]
 [Score "EW 110"]
-{Drugi stół: 3\D W =, wist \H4 (EW 110)
+{[MJ] Przeciwnik N w drugiej lewie chytrze dokłada \H6, więc trzeciego kiera
+Bartek przebija wysoko. Teraz dochodzi do stołu \SA i z niewiadomych przyczyn
+gra \D10 rolując kontrakt. N odpycha się treflami, a Bartek pikami, a po
+wzięciu w stole gra czwartego trefla, którego N przebija karem i wychodzi w
+trefla... Fałszywy renons i lewa więcej dla EW.
+
+Drugi stół: 3\D W =, wist \H4 (EW 110)\n
 WYNIK: +0}
+[VisitTeam "CKiS Skawina"]
+[Auction "W"]
+1S Pass 1NT Pass
+2D Pass Pass 2H
+Pass Pass 3D AP
 [Play "N"]
 H4
+[OptimumResultTable "Declarer;Denomination\2R;Result\1R"]
+N NT 6
+N  S 4
+N  H 6
+N  D 2
+N  C 6
+S NT 6
+S  S 4
+S  H 6
+S  D 2
+S  C 6
+E NT 7
+E  S 8
+E  H 6
+E  D 9
+E  C 7
+W NT 6
+W  S 8
+W  H 6
+W  D 9
+W  C 7
 
 [Event "RUNDA 12, SEGMENT 2, STÓŁ A6"]
 [Site "Not known"]
 [Date "2026.12.13"]
-[Round "12"]
-[Room "Open"]
-[HomeTeam "Fourta Kraków"]
-[VisitTeam "CKiS Skawina"]
 [Board "13"]
 [West "Bartosz Bańkowski"]
 [North "Łukasz Lichota"]
 [East "Marek Jarosz"]
 [South "Jerzy Szałas"]
-[OtherNorth "Ignacy Kotewicz"]
-[OtherSouth "Mateusz Janik"]
-[OtherWest "Wiesław Dymek"]
-[OtherEast "Michał Omielski"]
 [Dealer "N"]
 [Vulnerable "All"]
 [Deal "N:J32.4.A974.KQJ32 T94.AJ7.T5.T8754 Q87.KQ9853.KQJ.6 AK65.T62.8632.A9"]
@@ -1643,122 +3332,258 @@ H4
 [Contract "3H"]
 [Result "7"]
 [Ability "N:87898 E:55545 S:87898 W:46545"]
+[BCFlags "1f"]
+[DoubleDummyTricks "87898878985554546545"]
+[HomeTeam "Fourta Kraków"]
 [Minimax "1NS120"]
+[OptimumScore "NS 120"]
+[OtherEast "Michał Omielski"]
+[OtherNorth "Ignacy Kotewicz"]
+[OtherSouth "Mateusz Janik"]
+[OtherWest "Wiesław Dymek"]
+[ParContract "NS 1N+1"]
+[Room "Open"]
+[Round "12"]
 [Score "NS -200"]
-{Drugi stół: 3BA S -1, wist \SK (NS -100)
+{[MJ] Bardzo dziwna licytacja. Po wiście trzy razy w piki przeciwnik gra
+trefla, którego Bartek bierze i ponawia trefla. Teraz kier do króla i mały kier
+z powrotem, więc kolejny trefl promuje jeszcze \H10.
+
+Drugi stół: 3BA S -1, wist \SK (NS -100)\n
 WYNIK: +3}
+[VisitTeam "CKiS Skawina"]
+[Auction "N"]
+1C Pass 1H Pass
+1NT Pass 3H AP
 [Play "W"]
 SK
+[OptimumResultTable "Declarer;Denomination\2R;Result\1R"]
+N NT 8
+N  S 7
+N  H 8
+N  D 9
+N  C 8
+S NT 8
+S  S 7
+S  H 8
+S  D 9
+S  C 8
+E NT 5
+E  S 5
+E  H 5
+E  D 4
+E  C 5
+W NT 4
+W  S 6
+W  H 5
+W  D 4
+W  C 5
 
 [Event "RUNDA 12, SEGMENT 2, STÓŁ A6"]
 [Site "Not known"]
 [Date "2026.12.13"]
-[Round "12"]
-[Room "Open"]
-[HomeTeam "Fourta Kraków"]
-[VisitTeam "CKiS Skawina"]
 [Board "14"]
 [West "Bartosz Bańkowski"]
 [North "Łukasz Lichota"]
 [East "Marek Jarosz"]
 [South "Jerzy Szałas"]
-[OtherNorth "Ignacy Kotewicz"]
-[OtherSouth "Mateusz Janik"]
-[OtherWest "Wiesław Dymek"]
-[OtherEast "Michał Omielski"]
 [Dealer "E"]
 [Vulnerable "None"]
-[Deal "N:2.54.T83.AQJ9843 KJ7.JT9632.62.T5 A83.A7.AKQ75.K76 QT9654.KQ8.J94.2"]
+[Deal "E:KJ7.JT9632.62.T5 A83.A7.AKQ75.K76 QT9654.KQ8.J94.2 2.54.T83.AQJ9843"]
 [Scoring "Teams"]
 [Declarer "S"]
 [Contract "6C"]
 [Result "13"]
 [Ability "N:D66DD E:07600 S:D66DD W:07600"]
+[BCFlags "1f"]
+[DoubleDummyTricks "d66ddd66dd0760007600"]
+[HomeTeam "Fourta Kraków"]
 [Minimax "7NS1520"]
+[OptimumScore "NS 1520"]
+[OtherEast "Michał Omielski"]
+[OtherNorth "Ignacy Kotewicz"]
+[OtherSouth "Mateusz Janik"]
+[OtherWest "Wiesław Dymek"]
+[ParContract "NS 7N="]
+[Room "Open"]
+[Round "12"]
 [Score "NS 940"]
-{Drugi stół: 5\C N +2, wist \HJ (NS 440)
+{[MJ] Wygląda na to, że 3\C było nieforsujące (nie pytałem). Z moją ręką chyba
+po prostu trzeba licytować 4\S. Nikt w lidze nie dochodzi do doskonałego szlema
+treflowego, ale tylko na kilku stołach ludzie utykają w końcówce (niestety
+również nasi).
+
+Drugi stół: 5\C N +2, wist \HJ (NS 440)\n
 WYNIK: -11}
+[VisitTeam "CKiS Skawina"]
+[Auction "E"]
+Pass 1C 2S 3C
+3S 3NT Pass 5C
+Pass 6C AP
 [Play "W"]
 HK
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT 13
+N  S  6
+N  H  6
+N  D 13
+N  C 13
+S NT 13
+S  S  6
+S  H  6
+S  D 13
+S  C 13
+E NT  0
+E  S  7
+E  H  6
+E  D  0
+E  C  0
+W NT  0
+W  S  7
+W  H  6
+W  D  0
+W  C  0
 
 [Event "RUNDA 12, SEGMENT 2, STÓŁ A6"]
 [Site "Not known"]
 [Date "2026.12.13"]
-[Round "12"]
-[Room "Open"]
-[HomeTeam "Fourta Kraków"]
-[VisitTeam "CKiS Skawina"]
 [Board "15"]
 [West "Bartosz Bańkowski"]
 [North "Łukasz Lichota"]
 [East "Marek Jarosz"]
 [South "Jerzy Szałas"]
-[OtherNorth "Ignacy Kotewicz"]
-[OtherSouth "Mateusz Janik"]
-[OtherWest "Wiesław Dymek"]
-[OtherEast "Michał Omielski"]
 [Dealer "S"]
 [Vulnerable "NS"]
-[Deal "N:Q963.AKQ4.T4.963 J52.J8.AQ932.AJ4 K84.T753.8765.Q5 AT7.962.KJ.KT872"]
+[Deal "S:K84.T753.8765.Q5 AT7.962.KJ.KT872 Q963.AKQ4.T4.963 J52.J8.AQ932.AJ4"]
 [Scoring "Teams"]
 [Declarer "W"]
 [Contract "3NT"]
 [Result "9"]
 [Ability "N:26722 E:976BB S:26722 W:976BB"]
+[BCFlags "1f"]
+[DoubleDummyTricks "2672226722976bb976bb"]
+[HomeTeam "Fourta Kraków"]
 [Minimax "3NW-400"]
+[OptimumScore "EW 400"]
+[OtherEast "Michał Omielski"]
+[OtherNorth "Ignacy Kotewicz"]
+[OtherSouth "Mateusz Janik"]
+[OtherWest "Wiesław Dymek"]
+[ParContract "EW 3N=; EW 5C=; EW 5D="]
+[Room "Open"]
+[Round "12"]
 [Score "EW 400"]
-{Drugi stół: 3BA W =, wist \HA (EW 400)
+{[MJ] Taki mamy w systemie sposób, aby zagrać 3BA z ręki partnera. Przeciwnik
+dopytuje się o znaczenie licytacji i czy 1\H może być z trójki. Następnie
+ściąga trzy kiery i odchodzi w pika.
+
+To zagranie powinno zostać wpisane do biluetynu! Ponieważ oferuje Bartkowi
+szansę na wygranie kontraktu jeśli N miał \HAKD i \SD. Co prawda ciągle \CD już
+się nie mieści i można zaimpasować u S, ale Bartek gra w pika... a przeciwnik
+bierze na \SD i odchodzi bokiem.
+
+Drugi stół: 3BA W =, wist \HA (EW 400)\n
 WYNIK: +0}
+[VisitTeam "CKiS Skawina"]
+[Auction "S"]
+Pass 1C Pass 1D
+Pass 1H Pass 3S =1=
+Pass 3NT AP
+[Note "1: tranfer na 3BA"]
 [Play "N"]
 HA
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT  2
+N  S  6
+N  H  7
+N  D  2
+N  C  2
+S NT  2
+S  S  6
+S  H  7
+S  D  2
+S  C  2
+E NT  9
+E  S  7
+E  H  6
+E  D 11
+E  C 11
+W NT  9
+W  S  7
+W  H  6
+W  D 11
+W  C 11
 
 [Event "RUNDA 12, SEGMENT 2, STÓŁ A6"]
 [Site "Not known"]
 [Date "2026.12.13"]
-[Round "12"]
-[Room "Open"]
-[HomeTeam "Fourta Kraków"]
-[VisitTeam "CKiS Skawina"]
 [Board "16"]
 [West "Bartosz Bańkowski"]
 [North "Łukasz Lichota"]
 [East "Marek Jarosz"]
 [South "Jerzy Szałas"]
-[OtherNorth "Ignacy Kotewicz"]
-[OtherSouth "Mateusz Janik"]
-[OtherWest "Wiesław Dymek"]
-[OtherEast "Michał Omielski"]
 [Dealer "W"]
 [Vulnerable "EW"]
-[Deal "N:K87.T743.8654.Q6 AJ92.9862.A97.K5 T54.KJ5.Q2.AT983 Q63.AQ.KJT3.J742"]
+[Deal "W:Q63.AQ.KJT3.J742 K87.T743.8654.Q6 AJ92.9862.A97.K5 T54.KJ5.Q2.AT983"]
 [Scoring "Teams"]
 [Declarer "W"]
 [Contract "3NT"]
 [Result "9"]
 [Ability "N:32334 E:ABAA9 S:32334 W:ABAA9"]
+[BCFlags "1f"]
+[DoubleDummyTricks "3233432334abaa9abaa9"]
+[HomeTeam "Fourta Kraków"]
 [Minimax "4SW-650"]
+[OptimumScore "EW 650"]
+[OtherEast "Michał Omielski"]
+[OtherNorth "Ignacy Kotewicz"]
+[OtherSouth "Mateusz Janik"]
+[OtherWest "Wiesław Dymek"]
+[ParContract "EW 4S+1"]
+[Room "Open"]
+[Round "12"]
 [Score "EW 600"]
-{Drugi stół: 3BA W =, wist \S8 (EW 600)
+{[MJ] S podkłada damę, Bartek gra \SK z ręki, wraca karem i ponawia pika do
+\S9. Impas kier wychodzi, więc 9 lew.
+
+Drugi stół: 3BA W =, wist \S8 (EW 600)\n
 WYNIK: +0}
+[VisitTeam "CKiS Skawina"]
+[Auction "W"]
+1C Pass 1H Pass
+1NT Pass 3NT AP
 [Play "N"]
 D6
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT  3
+N  S  2
+N  H  3
+N  D  3
+N  C  4
+S NT  3
+S  S  2
+S  H  3
+S  D  3
+S  C  4
+E NT 10
+E  S 11
+E  H 10
+E  D 10
+E  C  9
+W NT 10
+W  S 11
+W  H 10
+W  D 10
+W  C  9
 
 [Event "RUNDA 12, SEGMENT 2, STÓŁ A6"]
 [Site "Not known"]
 [Date "2026.12.13"]
-[Round "12"]
-[Room "Open"]
-[HomeTeam "Fourta Kraków"]
-[VisitTeam "CKiS Skawina"]
 [Board "17"]
 [West "Bartosz Bańkowski"]
 [North "Łukasz Lichota"]
 [East "Marek Jarosz"]
 [South "Jerzy Szałas"]
-[OtherNorth "Ignacy Kotewicz"]
-[OtherSouth "Mateusz Janik"]
-[OtherWest "Wiesław Dymek"]
-[OtherEast "Michał Omielski"]
 [Dealer "N"]
 [Vulnerable "None"]
 [Deal "N:AQ743.3.AK8.AQ43 5.T872.JT94.KJT5 J96.AJ65.Q75.872 KT82.KQ94.632.96"]
@@ -1767,102 +3592,243 @@ D6
 [Contract "4S"]
 [Result "9"]
 [Ability "N:9A779 E:43654 S:9A679 W:43654"]
+[BCFlags "1f"]
+[DoubleDummyTricks "9a7799a6794365443654"]
+[HomeTeam "Fourta Kraków"]
 [Minimax "4SS420"]
+[OptimumScore "NS 420"]
+[OtherEast "Michał Omielski"]
+[OtherNorth "Ignacy Kotewicz"]
+[OtherSouth "Mateusz Janik"]
+[OtherWest "Wiesław Dymek"]
+[ParContract "NS 4S="]
+[Room "Open"]
+[Round "12"]
 [Score "NS -50"]
-{Drugi stół: 4\S N -1, wist \DJ (NS -50)
+{[MJ] Bardzo ciekawe rozdanie. Przeciwnik bierze w ręce, dochodzi kierem do
+stołu i gra pika na impas, a następnie \CA i \Cx. Nie dostrzegam końcowego
+wpustu i odchodzę "bezpieczenie" w kiera pomagając skrócić się w ręce. Teraz
+wystarczy ściągnąć dwa kara, przebić kiera w ręce i odepchnać się treflem. Ale
+przeciwnik nie dostrzega takiej rozgrywki, tylko ponawia trefla i przegrywa bez
+jednej.
+
+Drugi stół: 4\S N -1, wist \DJ (NS -50)\n
 WYNIK: +0}
+[VisitTeam "CKiS Skawina"]
+[Auction "N"]
+1C Pass 1H Pass
+2S Pass 3S Pass
+4C X 4H Pass
+4S AP
 [Play "E"]
 DJ
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT  9
+N  S 10
+N  H  7
+N  D  7
+N  C  9
+S NT  9
+S  S 10
+S  H  6
+S  D  7
+S  C  9
+E NT  4
+E  S  3
+E  H  6
+E  D  5
+E  C  4
+W NT  4
+W  S  3
+W  H  6
+W  D  5
+W  C  4
 
 [Event "RUNDA 12, SEGMENT 2, STÓŁ A6"]
 [Site "Not known"]
 [Date "2026.12.13"]
-[Round "12"]
-[Room "Open"]
-[HomeTeam "Fourta Kraków"]
-[VisitTeam "CKiS Skawina"]
 [Board "18"]
 [West "Bartosz Bańkowski"]
 [North "Łukasz Lichota"]
 [East "Marek Jarosz"]
 [South "Jerzy Szałas"]
-[OtherNorth "Ignacy Kotewicz"]
-[OtherSouth "Mateusz Janik"]
-[OtherWest "Wiesław Dymek"]
-[OtherEast "Michał Omielski"]
 [Dealer "E"]
 [Vulnerable "NS"]
-[Deal "N:4.KQ85.JT9.KQ983 87.964.A874.T654 AKJ32.T3.K5.AJ72 QT965.AJ72.Q632."]
+[Deal "E:87.964.A874.T654 AKJ32.T3.K5.AJ72 QT965.AJ72.Q632. 4.KQ85.JT9.KQ983"]
 [Scoring "Teams"]
 [Declarer "S"]
 [Contract "3NT"]
 [Result "10"]
 [Ability "N:9886B E:35462 S:9886B W:35562"]
+[BCFlags "1f"]
+[DoubleDummyTricks "9886b9886b3546235562"]
+[HomeTeam "Fourta Kraków"]
 [Minimax "3NS600"]
+[OptimumScore "NS 600"]
+[OtherEast "Michał Omielski"]
+[OtherNorth "Ignacy Kotewicz"]
+[OtherSouth "Mateusz Janik"]
+[OtherWest "Wiesław Dymek"]
+[ParContract "NS 3N=; NS 5C="]
+[Room "Open"]
+[Round "12"]
 [Score "NS 630"]
-{Drugi stół: 6\C S -1, wist \D2 (NS -100)
+{[MJ] Przeciwnik bardzo celnie przepuszcza pierwszą lewę do \H10 i ponawia
+kiera. Po ściągnięciu trefli Bartek zostaje wpuszczony i nadróbka.\n
+Na drugim stole jakiś dziwny szlemik bez dwóch asów.
+
+Drugi stół: 6\C S -1, wist \D2 (NS -100)\n
 WYNIK: -12}
+[VisitTeam "CKiS Skawina"]
+[Auction "E"]
+Pass 1S Pass 2C
+Pass 2NT Pass 3NT
+AP
 [Play "W"]
 H2
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT  9
+N  S  8
+N  H  8
+N  D  6
+N  C 11
+S NT  9
+S  S  8
+S  H  8
+S  D  6
+S  C 11
+E NT  3
+E  S  5
+E  H  4
+E  D  6
+E  C  2
+W NT  3
+W  S  5
+W  H  5
+W  D  6
+W  C  2
 
 [Event "RUNDA 12, SEGMENT 2, STÓŁ A6"]
 [Site "Not known"]
 [Date "2026.12.13"]
-[Round "12"]
-[Room "Open"]
-[HomeTeam "Fourta Kraków"]
-[VisitTeam "CKiS Skawina"]
 [Board "19"]
 [West "Bartosz Bańkowski"]
 [North "Łukasz Lichota"]
 [East "Marek Jarosz"]
 [South "Jerzy Szałas"]
-[OtherNorth "Ignacy Kotewicz"]
-[OtherSouth "Mateusz Janik"]
-[OtherWest "Wiesław Dymek"]
-[OtherEast "Michał Omielski"]
 [Dealer "S"]
 [Vulnerable "EW"]
-[Deal "N:JT976.A9.QJT.Q92 3.QJ2.K98762.T54 542.KT64.A3.A873 AKQ8.8753.54.KJ6"]
+[Deal "S:542.KT64.A3.A873 AKQ8.8753.54.KJ6 JT976.A9.QJT.Q92 3.QJ2.K98762.T54"]
 [Scoring "Teams"]
 [Declarer "E"]
 [Contract "2D"]
 [Result "7"]
 [Ability "N:89758 E:54574 S:89758 W:54575"]
+[BCFlags "1f"]
+[DoubleDummyTricks "89758897585457454575"]
+[HomeTeam "Fourta Kraków"]
 [Minimax "1SS140"]
+[OptimumScore "NS 140"]
+[OtherEast "Michał Omielski"]
+[OtherNorth "Ignacy Kotewicz"]
+[OtherSouth "Mateusz Janik"]
+[OtherWest "Wiesław Dymek"]
+[ParContract "NS 1S+2"]
+[Room "Open"]
+[Round "12"]
 [Score "EW -100"]
-{Drugi stół: 2\S N +1, wist \HQ (NS 140)
+{[MJ] Zaczynam bardzo dobrze ściągając tylko dwa piki (wyrzutka kiera) żeby
+uniknąć promocji, ale następnie gram karo do \DK i przegrywam -1.
+
+Drugi stół: 2\S N +1, wist \HQ (NS 140)\n
 WYNIK: +1}
+[VisitTeam "CKiS Skawina"]
+[Auction "S"]
+Pass 1C Pass 1D
+Pass 1H Pass 2D
+AP
 [Play "S"]
 S4
+[OptimumResultTable "Declarer;Denomination\2R;Result\1R"]
+N NT 8
+N  S 9
+N  H 7
+N  D 5
+N  C 8
+S NT 8
+S  S 9
+S  H 7
+S  D 5
+S  C 8
+E NT 5
+E  S 4
+E  H 5
+E  D 7
+E  C 4
+W NT 5
+W  S 4
+W  H 5
+W  D 7
+W  C 5
 
 [Event "RUNDA 12, SEGMENT 2, STÓŁ A6"]
 [Site "Not known"]
 [Date "2026.12.13"]
-[Round "12"]
-[Room "Open"]
-[HomeTeam "Fourta Kraków"]
-[VisitTeam "CKiS Skawina"]
 [Board "20"]
 [West "Bartosz Bańkowski"]
 [North "Łukasz Lichota"]
 [East "Marek Jarosz"]
 [South "Jerzy Szałas"]
-[OtherNorth "Ignacy Kotewicz"]
-[OtherSouth "Mateusz Janik"]
-[OtherWest "Wiesław Dymek"]
-[OtherEast "Michał Omielski"]
 [Dealer "W"]
 [Vulnerable "All"]
-[Deal "N:T862.Q.AQ8.KQT53 .9765.KT953.9874 AKQ97.K2.J7642.A J543.AJT843..J62"]
+[Deal "W:J543.AJT843..J62 T862.Q.AQ8.KQT53 .9765.KT953.9874 AKQ97.K2.J7642.A"]
 [Scoring "Teams"]
 [Declarer "S"]
 [Contract "2S"]
 [Result "11"]
 [Ability "N:AB495 E:22936 S:AB395 W:22936"]
+[BCFlags "1f"]
+[DoubleDummyTricks "ab495ab3952293622936"]
+[HomeTeam "Fourta Kraków"]
 [Minimax "5SS650"]
+[OptimumScore "NS 650"]
+[OtherEast "Michał Omielski"]
+[OtherNorth "Ignacy Kotewicz"]
+[OtherSouth "Mateusz Janik"]
+[OtherWest "Wiesław Dymek"]
+[ParContract "NS 5S="]
+[Room "Open"]
+[Round "12"]
 [Score "NS 200"]
-{Drugi stół: 4\S S =, wist \HA (NS 620)
+{[MJ] Bardzo dziwna licytacja przeciwników.
+
+Drugi stół: 4\S S =, wist \HA (NS 620)\n
 WYNIK: +9}
+[VisitTeam "CKiS Skawina"]
+[Auction "W"]
+2D X Pass =1= 2S
+AP
+[Note "1: mogę grać w kara"]
 [Play "W"]
 HA
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT 10
+N  S 11
+N  H  4
+N  D  9
+N  C  5
+S NT 10
+S  S 11
+S  H  3
+S  D  9
+S  C  5
+E NT  2
+E  S  2
+E  H  9
+E  D  3
+E  C  6
+W NT  2
+W  S  2
+W  H  9
+W  D  3
+W  C  6
