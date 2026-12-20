@@ -656,13 +656,16 @@ W  C  4
 [ParContract "E 2H=; EW 2S="]
 [Room "Open"]
 [Round "10"]
-[Score "EW +470"]
+[Score "EW 470"]
 {[MJ] Zakwalifikowałem rękę jako "średniego" trefla, u mnie 2\C wytłumaczone
 jako "drury", nie wydaje mi się abyśmy byli w pozycji sforsowanej i trzeba
 kontrować. Wist pikowy rozwiązywał jedyny potencjalny problem rozgrywającego.
 
+[BB] U mnie 2\C było wytłumaczone jako naturalne.
+
 Drugi stół: 2\S W -2, wist \D4 (EW -100)\n
-WYNIK: -11}
+WYNIK: -11
+}
 [VisitTeam "8 pików Kraków"]
 [Auction "S"]
 1C 1S 1NT 2C
@@ -920,6 +923,8 @@ przenosi na 5\D. Wist \CW bardzo ułatwia (po czerwonym wiście trzeba skorzysta
 z dojścia do stołu żeby zagrać pika do króla, a później ustawić przymus
 kierowo-treflowy na W).
 
+[BB] 3BA wydawało mi się kompletnie bez szans, więc dalem 4\H z planem wyniesienia w 5\D jeśli pójdzie kontra.
+
 Drugi stół: 3BA N -3, wist \S7 (NS -300)\n
 WYNIK: +14}
 [VisitTeam "8 pików Kraków"]
@@ -1050,6 +1055,8 @@ okrążeniu. Po wiście karowym. Jeszcze trudniej byłoby po otwarciu 1BA jeżel
 taką odzywkę wybrałby przeciwnik (dla mnie osobiście to jest po prostu silny
 trefl).
 
+[BB] Może otwarcie 4\H? Natomiast źle rozegrałem, po impasie pik, zamiast ściągnąć asa, zagrałem kiera.
+
 Drugi stół: 4\H S =, wist \D7 (NS 420)\n
 WYNIK: +0}
 [VisitTeam "8 pików Kraków"]
@@ -1175,6 +1182,8 @@ W  C 8
 {[MJ] Osobiście nie podoba mi się odzywka 4\H, ja bardziej skłaniałbym się do
 2\H lub ewentualnie 3\C jako inwit bez fitu. Puściłem analizę dla 10K rozdań i
 partner z reguły w kiery nie bierze nawet 9 lew.
+
+[BB] Nie byłem zadowolony z mojej odzywki przy stole, nie miałem pojęcia co licytować, myślałem jeszcze nad inwitem z fitem z krótkością (2\S).
 
 Drugi stół: 4\H S -1, wist \SA (NS -50)\n
 WYNIK: +0}
@@ -1302,6 +1311,8 @@ kontrować. Przeciwnik przebił trefle i piki, a w czterokartowej końcówce na
 zagranego kiera ze stołu Bartek nie wstawia waleta wypuszczając kontrakt. Teraz
 zagrałem \DK na to że Bartek ma waleta i przeciwnik się pomyli, ale to puściło
 nadróbkę.
+
+[BB] Partner nie dał kontry na 3\D, więc wyglądało że może być różnie, ale ze względu na licytacje i przeciwników, niestety dałem kontrę.
 
 Drugi stół: 2\DX S +1, wist \HA (NS 280)\n
 WYNIK: -7}
@@ -1690,6 +1701,8 @@ W  C 6
 {[MJ] Dziwna licytacja przeciwników, ale w rezultacie nie ma wistu karowego. Na
 drugim stole kontrakt grany z drugiej ręki, ale przeciwnicy blokują kolor.
 
+[BB] Nie było alertów, więc stwierdziłem, że nie wyrobię lew karowych, a że nie mam dojścia - zawistowałem w "czwarty kolor"...
+
 Drugi stół: 3BA S +1, wist \D6 (NS 630) WYNIK: -2}
 [VisitTeam "CKiS Skawina"]
 [Auction "S"]
@@ -1887,6 +1900,8 @@ przeciwniczka odblokowuje \DK i gra małego pika. Teraz już jest bez dwóch,
 przebitka kierowa i \CA, ale Bartek chyba obawia się że w ręce N zostało
 jeszcze jedno karo i nerwowo ściąga \SA.
 
+[BB] Patrząc na wcześniejsze licytaje przeciwników, chciałem ich złapać na błędzie. Normalnie licytowałbym piki.
+
 Drugi stół: 2\S W +1, wist \CJ (EW 140) WYNIK: +2}
 [VisitTeam "CKiS Skawina"]
 [Auction "E"]
@@ -2008,6 +2023,8 @@ W  C 4
 [Score "NS -100"]
 {[MJ] Z niewiadomych przyczyn Bartek nie licytuje wyżej. Końcówka jest nie do
 wylicytowania, ale 3\S to normalny kontrakt.
+
+[BB] Moje myślenie - nie widziałem końcówki z mojej ręki, oni byli po partii i grali jak grali, więc wolałem w tych założeniach bronić.
 
 Drugi stół: 2\S E +2, wist \H4 (EW 170)WYNIK: -2}
 [VisitTeam "CKiS Skawina"]
